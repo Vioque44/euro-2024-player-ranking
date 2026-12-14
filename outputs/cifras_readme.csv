@@ -1,0 +1,187 @@
+clave,valor
+partidos,51
+jugadores_ranking,174
+jugadores_portero,21
+portero_1,Mike Maignan (79)
+portero_2,Unai Simón (77)
+portero_3,Jan Oblak (74)
+margen_nota_portero,20
+margen_puesto_portero,8
+primero_se_mantiene_portero,36%
+jugadores_central,46
+central_1,Aymeric Laporte (82)
+central_2,Pepe (79)
+central_3,Stefan de Vrij (76)
+margen_nota_central,12
+margen_puesto_central,12
+primero_se_mantiene_central,47%
+jugadores_lateral,30
+lateral_1,Nuno Mendes (76)
+lateral_2,Theo Hernández (75)
+lateral_3,Marc Cucurella (73)
+margen_nota_lateral,12
+margen_puesto_lateral,6
+primero_se_mantiene_lateral,2%
+jugadores_centrocampista,32
+centrocampista_1,N'Golo Kanté (82)
+centrocampista_2,Fabián Ruiz (72)
+centrocampista_3,Rodri (70)
+margen_nota_centrocampista,12
+margen_puesto_centrocampista,7
+primero_se_mantiene_centrocampista,52%
+jugadores_mediapunta,29
+mediapunta_1,Lamine Yamal (80)
+mediapunta_2,Daniel Olmo (77)
+mediapunta_3,Jamal Musiala (76)
+margen_nota_mediapunta,14
+margen_puesto_mediapunta,6
+primero_se_mantiene_mediapunta,26%
+jugadores_delantero,16
+delantero_1,Kai Havertz (79)
+delantero_2,Memphis Depay (68)
+delantero_3,Breel Embolo (66)
+margen_nota_delantero,18
+margen_puesto_delantero,6
+primero_se_mantiene_delantero,62%
+margen_nota_min,12
+margen_nota_max,20
+margen_puesto_min,6
+margen_puesto_max,12
+mejor_nota_de_campo,82
+en_el_tercio_superior,51
+tercio_superior_poco_firmes,3
+fuera_del_tercio_que_lo_alcanzan,6
+lateral_1_nota,75.5
+lateral_2_nota,75.5
+laterales_diferencia,0.04
+lateral_1_sigue_arriba,88%
+lateral_2_sigue_arriba,98%
+participacion_parte_min,4%
+participacion_parte_max,11%
+participacion_cambio_medio,1.4
+participacion_cambio_max,8
+participacion_primeros_distintos,2
+participacion_primeros_distintos_nombres,centre backs and attacking midfielders and wingers
+posesion_correlacion_min,0.37
+posesion_correlacion_max,0.68
+posesion_cambio_medio,2.1
+posesion_cambio_max,12
+efectiva_delantero_finalizacion,87%
+declarada_delantero_finalizacion,55%
+efectiva_portero_paradas,87%
+declarada_portero_paradas,60%
+efectiva_centrocampista_progresion,54%
+declarada_centrocampista_progresion,35%
+efectiva_centrocampista_creacion,3%
+declarada_centrocampista_creacion,20%
+efectiva_portero_dominio,nothing
+declarada_portero_dominio,15%
+efectiva_delantero_espaldas,nothing
+declarada_delantero_espaldas,10%
+efectiva_delantero_asociacion,10%
+declarada_delantero_asociacion,20%
+independiente_delantero_finalizacion,81%
+independiente_portero_paradas,81%
+independiente_centrocampista_progresion,45%
+correlacion_centrocampista_creacion,-0.42
+puestos_con_pesos_cumplidos,3
+puestos_con_pesos_cumplidos_nombres,"centre backs, full backs and attacking midfielders and wingers"
+puestos_sin_pesos_cumplidos,3
+porteros_tiros_min,10
+porteros_tiros_max,36
+porteros_tiros_mediana,17
+porteros_varianza_observada,0.0048
+porteros_varianza_por_azar,0.0089
+porteros_max_veces_margen,1.84
+porteros_max_veces_margen_nombre,Jan Oblak
+porteros_evitados_de_media,0.66
+porteros_un_gol_mediana,8
+porteros_un_gol_menos_mediana,4
+porteros_un_gol_mas_mediana,3
+porteros_ejemplo_nombre,Predrag Rajković
+porteros_ejemplo_puesto,8th
+porteros_ejemplo_tiros,10
+porteros_ejemplo_mejor,5th
+porteros_ejemplo_peor,19th
+mamardashvili_puesto,16th
+mamardashvili_tiros,36
+mamardashvili_evitados_puesto,4th
+jugadores_con_minutos,493
+fuera_por_repartir_puestos,3
+con_ratos_sueltos,37
+faltas_recibidas_defendiendo,390
+faltas_recibidas,"1,272"
+bloqueos_ofensivos,25
+pases_que_no_son_intentos,308
+intentos_minimos,5
+jugadores_con_un_porcentaje_sin_contar,41
+centrales_sin_entradas,16
+centrales_con_menos_de_10,33
+pases_min,48
+pases_mediana,199
+pases_max,562
+delanteros_tiros_min,3
+delanteros_tiros_mediana,8.5
+delanteros_tiros_max,23
+theo_aereos_disputados,4
+theo_aereos_ganados,3
+replicas,400
+lateral_2_veces_primero,24%
+carrilero_menos_que_lateral,10
+interior_menos_que_doble_pivote,3
+dos_puntas_menos_que_punta,24
+repartidos,5
+saliba_puesto,35th
+le_normand_puesto,43rd
+mbappe_puesto,11th
+olmo_puesto,2nd
+olmo_suplente,43%
+mbappe_minutos_de_mas,14
+valor_jugadores_de_la_regresion,449
+valor_explicado_separadas,62%
+valor_explicado_agrupadas,56%
+pueden_entrar,106
+baratos,18
+baratos_arriba,17%
+no_baratos_arriba,39%
+veces_lo_esperado_mediana,1.34
+baratos_arriba_jugadores,3
+no_baratos,88
+no_baratos_arriba_jugadores,34
+baratos_que_subieron,12
+no_baratos_que_subieron,37
+infravalorados,3
+infravalorados_nombres,"Giorgi Kochorashvili (1 million), Breel Embolo (12 million) and Jaka Bijol (10 million)"
+infravalorados_sigue_arriba,"Kochorashvili 57%, Embolo 70% and Bijol 54%"
+dependen_nombres,Dan Ndoye and Christoph Baumgartner
+dependen,2
+ndoye_veces,0.68
+ndoye_veces_agrupadas,0.44
+ndoye_valor_previo,14
+ndoye_valor_final,32
+seguimiento_lista,2.0
+seguimiento_resto,1.6
+seguimiento_resto_jugadores,15
+sin_cruzar,1
+revisados_en_julio,34
+mamardashvili_onces,4
+onces_jugadores,27
+onces_en_el_ranking,27
+onces_de_campo,25
+onces_tercio_superior,19
+onces_por_minutos,21
+onces_por_partidos,19
+onces_por_juego,18
+onces_al_azar,8
+onces_de_campo_en_tres_o_mas,10
+onces_de_campo_en_tres_o_mas_arriba,10
+modelo_tiros,"15,027"
+modelo_perdida,0.427
+modelo_perdida_recalibrado,0.497
+modelo_perdida_previo,0.599
+modelo_euro_goles,98
+modelo_euro_esperados,111
+presiones_sin_ajustar,-0.29
+presiones_ajustadas,+0.02
+con_balon_exponente_min,0.6
+con_balon_exponente_max,1.5

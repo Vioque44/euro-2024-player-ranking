@@ -1,0 +1,7 @@
+* text=auto eol=lf
+*.png binary
+*.woff2 binary
+*.ipynb -text
+*.jpg binary
+# codigo de terceros que la pagina sirve tal cual
+web/vendor/* linguist-vendored

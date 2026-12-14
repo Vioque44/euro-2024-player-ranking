@@ -1,0 +1,28 @@
+jugador_id,nombre,equipo,onces,listas,grupo,puesto,jugadores_del_puesto,nota,percentil_nota,nota_juego,puesto_juego,en_el_ranking,entre_los_tres_primeros,en_el_tercio_superior,tercio_superior_por_minutos,tercio_superior_por_partidos,tercio_superior_por_juego
+6655,Fabián Ruiz,Spain,6,"UEFA, Opta, WhoScored, FotMob, Flashscore, Sofascore",Centrocampista,2,32,71.8984,95.3125,69.2969,2,True,True,True,True,True,True
+16532,Daniel Olmo,Spain,6,"UEFA, Opta, WhoScored, FotMob, Flashscore, Sofascore",Mediapunta/Extremo,2,29,77.0517,94.8276,77.7586,3,True,True,True,True,True,True
+316046,Lamine Yamal,Spain,5,"UEFA, Opta, WhoScored, FotMob, Flashscore",Mediapunta/Extremo,1,29,79.9828,98.2759,79.4828,2,True,True,True,True,True,True
+17620,Marc Cucurella,Spain,4,"UEFA, Opta, FotMob, Sofascore",Lateral,3,30,73.4083,91.6667,71.7500,5,True,True,True,True,True,True
+20750,Cody Gakpo,Netherlands,4,"Opta, WhoScored, FotMob, Sofascore",Mediapunta/Extremo,4,29,76.1379,87.9310,74.8276,5,True,False,True,True,True,True
+68574,Nico Williams,Spain,4,"UEFA, Opta, WhoScored, FotMob",Mediapunta/Extremo,6,29,69.7845,81.0345,68.5345,9,True,False,True,True,True,True
+102371,Giorgi Mamardashvili,Georgia,4,"Opta, WhoScored, FotMob, Flashscore",Portero,16,21,39.8810,26.1905,39.2857,15,True,False,,,,
+20016,Pepe,Portugal,3,"WhoScored, FotMob, Flashscore",Central,2,46,78.5652,96.7391,82.8261,1,True,True,True,True,False,True
+39565,Jamal Musiala,Germany,3,"UEFA, WhoScored, Flashscore",Mediapunta/Extremo,3,29,76.3190,91.3793,77.3276,4,True,True,True,False,True,True
+5574,Toni Kroos,Germany,3,"Opta, FotMob, Sofascore",Centrocampista,5,32,64.8203,85.9375,63.5156,5,True,False,True,True,True,True
+5579,Joshua Kimmich,Germany,3,"Opta, WhoScored, Sofascore",Lateral,8,30,66.0500,75.0000,64.5000,9,True,False,True,True,True,True
+4353,Aymeric Laporte,Spain,2,"FotMob, Flashscore",Central,1,46,82.3478,98.9130,81.9565,2,True,True,True,True,True,True
+41092,Nuno Mendes,Portugal,2,"WhoScored, Flashscore",Lateral,1,30,75.5250,98.3333,78.9167,1,True,True,True,False,False,True
+3761,Mike Maignan,France,2,"UEFA, Sofascore",Portero,1,21,78.9881,97.6190,77.9762,1,True,True,,,,
+5549,Manuel Akanji,Switzerland,2,"UEFA, Opta",Central,15,46,57.5435,68.4783,55.0000,19,True,False,True,True,True,False
+3009,Kylian Mbappé,France,2,"Flashscore, Sofascore",Delantero,11,16,46.8281,34.3750,42.6562,12,True,False,False,True,True,False
+6765,Rodri,Spain,1,UEFA,Centrocampista,3,32,70.0469,92.1875,68.2812,4,True,True,True,True,True,True
+7005,João Cancelo,Portugal,1,Flashscore,Lateral,4,30,72.2833,88.3333,77.1667,2,True,False,True,False,False,True
+5206,Rúben Dias,Portugal,1,Sofascore,Central,6,46,68.2826,88.0435,69.3478,7,True,False,True,True,False,True
+4445,Jules Koundé,France,1,FotMob,Lateral,6,30,70.6833,81.6667,68.1667,7,True,False,True,True,True,True
+16047,Jaka Bijol,Slovenia,1,WhoScored,Central,12,46,59.6739,75.0000,59.7826,12,True,False,True,False,False,True
+3167,Antonio Rüdiger,Germany,1,Sofascore,Central,13,46,59.5000,72.8261,57.1739,13,True,False,True,True,True,True
+3205,Kyle Walker,England,1,UEFA,Lateral,12,30,58.6583,61.6667,54.2500,14,True,False,False,True,True,False
+30714,Jude Bellingham,England,1,Flashscore,Mediapunta/Extremo,13,29,57.6207,56.8966,53.1034,14,True,False,False,True,True,False
+34526,Marc Guehi,England,1,Opta,Central,23,46,50.5217,51.0870,45.8696,26,True,False,False,True,True,False
+3193,Bernardo Silva,Portugal,1,Sofascore,Mediapunta/Extremo,19,29,42.0086,36.2069,41.1207,18,True,False,False,True,False,False
+17592,William Saliba,France,1,UEFA,Central,35,46,38.7826,25.0000,32.8261,40,True,False,False,True,True,False

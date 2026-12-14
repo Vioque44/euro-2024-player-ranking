@@ -1,0 +1,320 @@
+jugador_id,nombre,equipo,grupo,subrol,posicion,cuota_grupo,minutos,minutos_suplente,partidos,minutos_puesto,motivo
+12293,Kaan Ayhan,Turkey,Centrocampista,Doble pivote,Left Defensive Midfield,0.5030,348.4400,45.0000,5,175.2578,Menos de 180 minutos en su puesto: repartió el torneo entre varios
+33018,Joško Gvardiol,Croatia,Lateral,Lateral,Left Back,0.6363,270.0000,0.0000,3,171.7921,Menos de 180 minutos en su puesto: repartió el torneo entre varios
+3620,Scott McTominay,Scotland,Mediapunta/Extremo,Mediapunta,Center Attacking Midfield,0.6276,270.0000,0.0000,3,169.4483,Menos de 180 minutos en su puesto: repartió el torneo entre varios
+16469,Tomáš Holeš,Czech Republic,Central,Central en defensa de tres,Right Center Back,1.0000,267.9171,0.0000,3,267.9171,Menos de 270 minutos en el torneo
+28211,Erik Janža,Slovenia,Lateral,Lateral,Left Back,1.0000,266.2665,0.0000,3,266.2665,Menos de 270 minutos en el torneo
+56905,Dennis Man,Romania,Mediapunta/Extremo,Banda,Right Midfield,1.0000,266.0698,25.9214,4,266.0698,Menos de 270 minutos en el torneo
+5202,Nacho,Spain,Central,Central en defensa de cuatro,Right Center Back,0.8723,265.4572,85.4572,4,265.4572,Menos de 270 minutos en el torneo
+8506,Konrad Laimer,Austria,Centrocampista,Doble pivote,Left Defensive Midfield,0.6147,264.5413,29.1044,4,162.6177,Menos de 270 minutos en el torneo
+19316,Roland Sallai,Hungary,Mediapunta/Extremo,Mediapunta,Left Attacking Midfield,0.7900,264.0807,0.0000,3,264.0807,Menos de 270 minutos en el torneo
+3655,Andrew Robertson,Scotland,Lateral,Carrilero,Left Wing Back,1.0000,259.3876,0.0000,3,259.3876,Menos de 270 minutos en el torneo
+38975,Georgiy Sudakov,Ukraine,Mediapunta/Extremo,Mediapunta,Center Attacking Midfield,0.6322,259.2294,0.0000,3,163.8812,Menos de 270 minutos en el torneo
+7156,Federico Chiesa,Italy,Mediapunta/Extremo,Extremo,Right Wing,0.8639,259.1999,35.2715,4,259.1999,Menos de 270 minutos en el torneo
+2972,Marcus Thuram,France,Delantero,Punta unico,Center Forward,0.6526,259.0445,37.2325,4,169.0445,Menos de 270 minutos en el torneo
+24438,Ylber Ramadani,Albania,Centrocampista,Doble pivote,Right Defensive Midfield,1.0000,258.2092,0.0000,3,258.2092,Menos de 270 minutos en el torneo
+7975,Lukáš Haraslín,Slovakia,Mediapunta/Extremo,Extremo,Left Wing,1.0000,255.8888,0.0000,4,255.8888,Menos de 270 minutos en el torneo
+22308,Anthony Ralston,Scotland,Lateral,Carrilero,Right Wing Back,1.0000,255.2017,0.0000,3,255.2017,Menos de 270 minutos en el torneo
+43913,Arthur Theate,Belgium,Lateral,Lateral,Left Back,1.0000,253.3805,0.0000,3,253.3805,Menos de 270 minutos en el torneo
+10992,Gianluca Scamacca,Italy,Delantero,Punta unico,Center Forward,1.0000,249.6294,20.5636,4,249.6294,Menos de 270 minutos en el torneo
+5660,Piotr Zieliński,Poland,Centrocampista,Interior,Left Center Midfield,1.0000,246.7569,0.0000,3,246.7569,Menos de 270 minutos en el torneo
+50502,Nicola Zalewski,Poland,Lateral,Carrilero,Left Wing Back,0.9286,244.9275,0.0000,3,244.9275,Menos de 270 minutos en el torneo
+10534,Callum McGregor,Scotland,Centrocampista,Doble pivote,Left Defensive Midfield,1.0000,244.8218,0.0000,3,244.8218,Menos de 270 minutos en el torneo
+25079,Artem Dovbyk,Ukraine,Delantero,Punta unico,Center Forward,1.0000,243.9073,0.0000,3,243.9073,Menos de 270 minutos en el torneo
+12921,Barnabás Varga,Hungary,Delantero,Punta unico,Center Forward,0.8775,241.6235,0.0000,3,241.6235,Menos de 270 minutos en el torneo
+32030,Nedim Bajrami,Albania,Mediapunta/Extremo,Banda,Center Attacking Midfield,1.0000,239.1480,0.0000,3,239.1480,Menos de 270 minutos en el torneo
+4269,Aleksandar Mitrović,Serbia,Delantero,Punta unico,Center Forward,1.0000,238.8055,0.0000,3,238.8055,Menos de 270 minutos en el torneo
+23646,Giorgi Chakvetadze,Georgia,Centrocampista,Interior,Right Center Midfield,0.7739,238.0837,30.0879,4,238.0837,Menos de 270 minutos en el torneo
+6318,Andrija Živković,Serbia,Lateral,Carrilero,Right Wing Back,1.0000,237.8310,0.0000,3,237.8310,Menos de 270 minutos en el torneo
+8621,Morten Hjulmand,Denmark,Centrocampista,Doble pivote,Right Defensive Midfield,1.0000,237.7023,0.0000,3,237.7023,Menos de 270 minutos en el torneo
+28040,Jindřich Staněk,Czech Republic,Portero,Portero,Goalkeeper,1.0000,233.1056,0.0000,3,233.1056,Menos de 270 minutos en el torneo
+5460,Andrej Kramarić,Croatia,Mediapunta/Extremo,Extremo,Left Wing,0.7390,228.2800,0.0000,3,228.2800,Menos de 270 minutos en el torneo
+5463,Luka Modrić,Croatia,Centrocampista,Interior,Right Center Midfield,1.0000,226.7215,0.0000,3,226.7215,Menos de 270 minutos en el torneo
+9481,Grant Campbell Hanley,Scotland,Central,Central en defensa de tres,Center Back,1.0000,225.0000,45.0000,3,225.0000,Menos de 270 minutos en el torneo
+5469,Marcelo Brozović,Croatia,Centrocampista,Pivote unico,Center Defensive Midfield,1.0000,225.0000,0.0000,3,225.0000,Menos de 270 minutos en el torneo
+89635,Milos Kerkez,Hungary,Lateral,Carrilero,Left Wing Back,1.0000,224.4140,0.0000,3,224.4140,Menos de 270 minutos en el torneo
+50436,Fabian Rieder,Switzerland,Mediapunta/Extremo,Mediapunta,Right Attacking Midfield,1.0000,223.1363,28.0593,5,223.1363,Menos de 270 minutos en el torneo
+12255,Federico Dimarco,Italy,Lateral,Lateral,Left Back,1.0000,222.8897,0.0000,3,222.8897,Menos de 270 minutos en el torneo
+22212,Orkun Kökçü,Turkey,Mediapunta/Extremo,Mediapunta,Center Attacking Midfield,0.5330,222.8638,9.2800,4,118.7851,Menos de 270 minutos en el torneo
+28034,Lukáš Provod,Czech Republic,Centrocampista,Doble pivote,Left Defensive Midfield,1.0000,222.6665,0.0000,3,222.6665,Menos de 270 minutos en el torneo
+9974,John McGinn,Scotland,Mediapunta/Extremo,Mediapunta,Right Attacking Midfield,0.4444,220.3914,0.0000,3,220.3914,Menos de 270 minutos en el torneo
+5456,Mateo Kovačić,Croatia,Centrocampista,Interior,Left Center Midfield,1.0000,218.6151,0.0000,3,218.6151,Menos de 270 minutos en el torneo
+21633,Joey Veerman,Netherlands,Centrocampista,Doble pivote,Left Defensive Midfield,0.7299,215.4254,122.9190,6,215.4254,Menos de 270 minutos en el torneo
+21294,Mykola Shaparenko,Ukraine,Centrocampista,Doble pivote,Right Defensive Midfield,1.0000,214.8381,0.0000,3,214.8381,Menos de 270 minutos en el torneo
+23558,Merih Demiral,Turkey,Central,Central en defensa de cuatro,Center Back,0.9996,214.4950,34.4950,4,214.4950,Menos de 270 minutos en el torneo
+3575,Oleksandr Zinchenko,Ukraine,Lateral,Lateral,Left Back,1.0000,213.6146,33.6146,3,213.6146,Menos de 270 minutos en el torneo
+6685,Mikel Oyarzabal,Spain,Delantero,Punta unico,Center Forward,0.7193,212.7728,153.0567,7,212.7728,Menos de 270 minutos en el torneo
+11820,Kevin Danso,Austria,Central,Central en defensa de cuatro,Right Center Back,1.0000,212.7186,32.7186,3,212.7186,Menos de 270 minutos en el torneo
+5633,Yannick Carrasco,Belgium,Mediapunta/Extremo,Banda,Right Midfield,0.6362,212.5792,50.5452,4,212.5792,Menos de 270 minutos en el torneo
+6963,Lorenzo Pellegrini,Italy,Mediapunta/Extremo,Extremo,Left Wing,0.5576,212.0015,17.1254,4,118.2137,Menos de 270 minutos en el torneo
+8931,Philipp Lienhart,Austria,Central,Central en defensa de cuatro,Left Center Back,1.0000,211.3228,0.0000,3,211.3228,Menos de 270 minutos en el torneo
+7024,Jorginho,Italy,Centrocampista,Pivote unico,Center Defensive Midfield,1.0000,209.8811,0.0000,3,209.8811,Menos de 270 minutos en el torneo
+34904,Róbert Boženík,Slovakia,Delantero,Punta unico,Center Forward,1.0000,207.4617,83.9048,4,207.4617,Menos de 270 minutos en el torneo
+3053,Leroy Sané,Germany,Mediapunta/Extremo,Extremo,Right Wing,1.0000,207.1022,79.9382,5,207.1022,Menos de 270 minutos en el torneo
+22097,Randal Kolo,France,Delantero,Punta unico,Center Forward,0.8368,205.7628,63.2995,5,205.7628,Menos de 270 minutos en el torneo
+41186,Jasir Asani,Albania,Mediapunta/Extremo,Extremo,Right Wing,1.0000,203.1821,0.0000,3,203.1821,Menos de 270 minutos en el torneo
+6687,Saša Lukić,Serbia,Centrocampista,Doble pivote,Left Defensive Midfield,0.7785,203.1225,0.0000,3,203.1225,Menos de 270 minutos en el torneo
+45863,Oleksandr Tymchyk,Ukraine,Lateral,Lateral,Right Back,1.0000,200.9248,20.9248,3,200.9248,Menos de 270 minutos en el torneo
+9466,Che Adams,Scotland,Delantero,Dos puntas,Right Center Forward,1.0000,200.6007,0.0000,3,200.6007,Menos de 270 minutos en el torneo
+30179,Ivan Ilić,Serbia,Centrocampista,Doble pivote,Right Defensive Midfield,1.0000,199.7682,45.0000,3,199.7682,Menos de 270 minutos en el torneo
+3042,Mikel Merino,Spain,Centrocampista,Doble pivote,Left Defensive Midfield,0.7514,195.4654,105.4654,7,195.4654,Menos de 270 minutos en el torneo
+46789,Bendegúz Bolla,Hungary,Lateral,Carrilero,Right Wing Back,1.0000,195.1841,45.0000,3,195.1841,Menos de 270 minutos en el torneo
+21261,Jonas Wind,Denmark,Mediapunta/Extremo,Mediapunta,Right Wing,0.5886,193.5593,13.7276,4,193.5593,Menos de 270 minutos en el torneo
+11396,Florian Grillitsch,Austria,Centrocampista,Doble pivote,Left Defensive Midfield,1.0000,190.5132,27.7009,4,190.5132,Menos de 270 minutos en el torneo
+39624,Francisco Conceição,Portugal,Mediapunta/Extremo,Mediapunta,Right Attacking Midfield,0.9065,190.3125,100.3125,4,190.3125,Menos de 270 minutos en el torneo
+15582,Donyell Malen,Netherlands,Mediapunta/Extremo,Extremo,Right Wing,0.9321,187.4835,74.9593,4,187.4835,Menos de 270 minutos en el torneo
+28565,Ianis Hagi,Romania,Mediapunta/Extremo,Banda,Left Midfield,1.0000,187.3468,54.5949,4,187.3468,Menos de 270 minutos en el torneo
+13315,Philipp Mwene,Austria,Lateral,Lateral,Left Back,1.0000,186.4128,0.0000,3,186.4128,Menos de 270 minutos en el torneo
+22242,Georgiy Tsitaishvili,Georgia,Lateral,Carrilero,Left Wing Back,1.0000,185.9471,57.1357,4,185.9471,Menos de 270 minutos en el torneo
+30926,Davide Frattesi,Italy,Centrocampista,Interior,Right Center Midfield,1.0000,185.9106,50.9106,4,185.9106,Menos de 270 minutos en el torneo
+264017,Anzor Mekvabishvili,Georgia,Centrocampista,Doble pivote,Right Defensive Midfield,1.0000,184.8341,12.5683,3,184.8341,Menos de 270 minutos en el torneo
+30486,Pedri,Spain,Mediapunta/Extremo,Mediapunta,Center Attacking Midfield,0.6805,183.9976,0.0000,4,183.9976,Menos de 270 minutos en el torneo
+43976,David Strelec,Slovakia,Delantero,Punta unico,Center Forward,1.0000,182.5383,56.4431,4,182.5383,Menos de 270 minutos en el torneo
+37330,Anatoliy Trubin,Ukraine,Portero,Portero,Goalkeeper,1.0000,180.0000,0.0000,2,180.0000,Menos de 270 minutos en el torneo
+11268,Attila Fiola,Hungary,Central,Central en defensa de tres,Right Center Back,0.7500,180.0000,0.0000,2,180.0000,Menos de 270 minutos en el torneo
+7031,Elseid Hysaj,Albania,Lateral,Lateral,Right Back,1.0000,180.0000,0.0000,2,180.0000,Menos de 270 minutos en el torneo
+29480,Jakub Moder,Poland,Centrocampista,Pivote unico,Center Defensive Midfield,1.0000,180.0000,90.0000,3,180.0000,Menos de 270 minutos en el torneo
+49337,Josip Stanišić,Croatia,Lateral,Lateral,Right Back,1.0000,180.0000,0.0000,2,180.0000,Menos de 270 minutos en el torneo
+8773,Marin Pongracic,Croatia,Central,Central en defensa de cuatro,Left Center Back,1.0000,180.0000,0.0000,2,180.0000,Menos de 270 minutos en el torneo
+30739,Paweł Dawidowicz,Poland,Central,Central en defensa de tres,Center Back,1.0000,180.0000,0.0000,2,180.0000,Menos de 270 minutos en el torneo
+5669,Wojciech Szczęsny,Poland,Portero,Portero,Goalkeeper,1.0000,180.0000,0.0000,2,180.0000,Menos de 270 minutos en el torneo
+3382,Luke Shaw,England,Lateral,Lateral,Left Back,0.7513,179.6769,89.6769,3,179.6769,Menos de 270 minutos en el torneo
+144127,Volodymyr Brazhko,Ukraine,Centrocampista,Doble pivote,Left Defensive Midfield,1.0000,177.5819,29.4955,3,177.5819,Menos de 270 minutos en el torneo
+18015,Dušan Vlahović,Serbia,Mediapunta/Extremo,Mediapunta,Left Attacking Midfield,0.5152,176.1167,25.2318,3,176.1167,Menos de 270 minutos en el torneo
+31067,Billy Gilmour,Scotland,Centrocampista,Doble pivote,Right Defensive Midfield,1.0000,176.0912,25.1782,3,176.0912,Menos de 270 minutos en el torneo
+24778,Eduardo Camavinga,France,Centrocampista,Interior,Left Center Midfield,1.0000,175.7055,85.7055,4,175.7055,Menos de 270 minutos en el torneo
+8068,Maximilian Wöber,Austria,Central,Central en defensa de cuatro,Left Center Back,1.0000,174.2738,27.9322,3,174.2738,Menos de 270 minutos en el torneo
+48178,Luka Lochoshvili,Georgia,Lateral,Carrilero,Left Wing Back,1.0000,174.0529,51.1886,4,174.0529,Menos de 270 minutos en el torneo
+40920,Márton Dárdai,Hungary,Central,Central en defensa de tres,Left Center Back,1.0000,173.5876,15.6590,3,173.5876,Menos de 270 minutos en el torneo
+39545,Alexander Prass,Austria,Lateral,Lateral,Left Back,1.0000,173.5872,83.5872,4,173.5872,Menos de 270 minutos en el torneo
+16005,Saba Kverkvelia,Georgia,Central,Central en defensa de tres,Right Center Back,1.0000,172.9169,16.8034,3,172.9169,Menos de 270 minutos en el torneo
+8546,Niclas Füllkrug,Germany,Delantero,Punta unico,Center Forward,0.9954,171.8391,171.8391,5,171.8391,Menos de 270 minutos en el torneo
+39483,Mykhailo Mudryk,Ukraine,Mediapunta/Extremo,Banda,Left Midfield,1.0000,170.2506,0.0000,2,170.2506,Menos de 270 minutos en el torneo
+16559,Leandro Trossard,Belgium,Mediapunta/Extremo,Extremo,Right Wing,1.0000,165.0404,35.5957,3,165.0404,Menos de 270 minutos en el torneo
+398886,Giorgi Gvelesiani,Georgia,Central,Central en defensa de tres,Right Center Back,1.0000,162.4027,13.0607,3,162.4027,Menos de 270 minutos en el torneo
+12034,David Raum,Germany,Lateral,Lateral,Left Back,1.0000,161.9417,30.6206,3,161.9417,Menos de 270 minutos en el torneo
+6748,Ferrán Torres,Spain,Mediapunta/Extremo,Extremo,Right Wing,1.0000,161.1089,92.8053,5,161.1089,Menos de 270 minutos en el torneo
+60343,Victor Kristiansen,Denmark,Lateral,Carrilero,Left Wing Back,1.0000,159.9382,30.2851,4,159.9382,Menos de 270 minutos en el torneo
+4587,Matteo Darmian,Italy,Lateral,Lateral,Left Back,0.6569,159.5822,11.8389,3,159.5822,Menos de 270 minutos en el torneo
+7531,Qazim Laçi,Albania,Mediapunta/Extremo,Mediapunta,Center Attacking Midfield,0.5768,159.4719,24.5691,3,159.4719,Menos de 270 minutos en el torneo
+39461,Cole Palmer,England,Mediapunta/Extremo,Mediapunta,Right Wing,0.9053,159.4231,159.4231,5,159.4231,Menos de 270 minutos en el torneo
+7162,Ádám Nagy,Hungary,Centrocampista,Doble pivote,Right Defensive Midfield,1.0000,158.3332,32.6220,3,158.3332,Menos de 270 minutos en el torneo
+31093,Mateo Retegui,Italy,Delantero,Dos puntas,Right Center Forward,0.9993,158.3024,68.3024,4,158.3024,Menos de 270 minutos en el torneo
+9085,Salih Özcan,Turkey,Centrocampista,Doble pivote,Right Defensive Midfield,1.0000,157.8930,39.9426,4,157.8930,Menos de 270 minutos en el torneo
+6821,Jesús Navas,Spain,Lateral,Lateral,Right Back,1.0000,157.7262,11.8723,3,157.7262,Menos de 270 minutos en el torneo
+3831,Dušan Tadić,Serbia,Mediapunta/Extremo,Mediapunta,Right Attacking Midfield,0.7648,152.9199,76.1945,3,152.9199,Menos de 270 minutos en el torneo
+23987,Rey Manaj,Albania,Delantero,Punta unico,Center Forward,1.0000,152.8301,17.7952,3,152.8301,Menos de 270 minutos en el torneo
+134272,David Jurásek,Czech Republic,Lateral,Carrilero,Left Wing Back,1.0000,152.3523,0.0000,2,152.3523,Menos de 270 minutos en el torneo
+16028,Diogo Dalot,Portugal,Lateral,Carrilero,Right Wing Back,0.8238,151.0573,0.0000,2,151.0573,Menos de 270 minutos en el torneo
+28914,Lovro Majer,Croatia,Mediapunta/Extremo,Extremo,Right Wing,0.7725,150.8081,15.8081,3,150.8081,Menos de 270 minutos en el torneo
+7829,Wout Weghorst,Netherlands,Delantero,Punta unico,Center Forward,0.9944,150.7775,150.7775,6,150.7775,Menos de 270 minutos en el torneo
+33680,Kacper Urbanski,Poland,Delantero,Dos puntas,Right Center Forward,0.7906,150.4972,7.1967,3,150.4972,Menos de 270 minutos en el torneo
+8784,Romano Schmid,Austria,Mediapunta/Extremo,Extremo,Right Wing,0.9542,149.8298,19.9411,4,149.8298,Menos de 270 minutos en el torneo
+78241,İsmail Yüksek,Turkey,Centrocampista,Doble pivote,Right Defensive Midfield,1.0000,149.6352,33.3540,3,149.6352,Menos de 270 minutos en el torneo
+2954,Youri Tielemans,Belgium,Centrocampista,Doble pivote,Right Defensive Midfield,0.9970,149.2174,20.5007,3,149.2174,Menos de 270 minutos en el torneo
+7663,Adam Buksa,Poland,Delantero,Dos puntas,Left Center Forward,1.0000,148.1279,0.0000,2,148.1279,Menos de 270 minutos en el torneo
+24921,Martín Zubimendi,Spain,Centrocampista,Doble pivote,Right Defensive Midfield,0.9982,146.3814,56.3814,4,146.3814,Menos de 270 minutos en el torneo
+33297,Patrick Wimmer,Austria,Mediapunta/Extremo,Extremo,Right Wing,1.0000,138.1535,78.0832,3,138.1535,Menos de 270 minutos en el torneo
+5474,Ivan Perišić,Croatia,Lateral,Lateral,Left Back,0.6211,137.7554,60.3965,3,137.7554,Menos de 270 minutos en el torneo
+39490,Luka Sučić,Croatia,Mediapunta/Extremo,Extremo,Right Wing,0.8026,137.5873,72.1608,3,137.5873,Menos de 270 minutos en el torneo
+10002,Scott McKenna,Scotland,Central,Central en defensa de tres,Left Center Back,1.0000,136.4822,46.4822,3,136.4822,Menos de 270 minutos en el torneo
+3664,Trent Alexander-Arnold,England,Centrocampista,Doble pivote,Right Defensive Midfield,0.8817,135.3264,16.0075,4,135.3264,Menos de 270 minutos en el torneo
+6993,Bryan Cristante,Italy,Centrocampista,Interior,Right Center Midfield,0.9982,134.6584,61.7838,3,134.6584,Menos de 270 minutos en el torneo
+8950,Orel Mangala,Belgium,Centrocampista,Doble pivote,Left Defensive Midfield,0.9998,134.4185,79.8587,4,134.4185,Menos de 270 minutos en el torneo
+35653,Tomáš Suslov,Slovakia,Mediapunta/Extremo,Extremo,Left Wing,1.0000,134.1112,134.1112,4,134.1112,Menos de 270 minutos en el torneo
+10540,Kieran Tierney,Scotland,Central,Central en defensa de tres,Left Center Back,1.0000,133.5178,0.0000,2,133.5178,Menos de 270 minutos en el torneo
+8309,Michael Gregoritsch,Austria,Delantero,Punta unico,Center Forward,1.0000,130.8516,74.3824,4,130.8516,Menos de 270 minutos en el torneo
+11335,Otar Kiteishvili,Georgia,Centrocampista,Pivote unico,Center Defensive Midfield,1.0000,128.4169,0.0000,2,128.4169,Menos de 270 minutos en el torneo
+5589,Sergej Milinković-Savić,Serbia,Centrocampista,Doble pivote,Left Defensive Midfield,0.7633,126.1189,36.1189,3,126.1189,Menos de 270 minutos en el torneo
+9927,Rúben Neves,Portugal,Centrocampista,Doble pivote,Left Defensive Midfield,0.9991,125.7079,125.7079,4,125.7079,Menos de 270 minutos en el torneo
+8654,Ante Budimir,Croatia,Delantero,Punta unico,Center Forward,1.0000,124.4263,70.2493,3,124.4263,Menos de 270 minutos en el torneo
+41542,Dani Vivian,Spain,Central,Central en defensa de cuatro,Right Center Back,0.9980,124.1461,34.1461,2,124.1461,Menos de 270 minutos en el torneo
+30940,Jure Balkovec,Slovenia,Lateral,Lateral,Left Back,1.0000,123.7335,3.7335,2,123.7335,Menos de 270 minutos en el torneo
+7044,Patrik Schick,Czech Republic,Delantero,Punta unico,Center Forward,1.0000,123.6993,0.0000,2,123.6993,Menos de 270 minutos en el torneo
+29399,Conor Gallagher,England,Centrocampista,Doble pivote,Right Defensive Midfield,1.0000,123.3116,78.3116,5,123.3116,Menos de 270 minutos en el torneo
+23649,Roman Yaremchuk,Ukraine,Delantero,Dos puntas,Left Center Forward,1.0000,122.6826,55.0176,3,122.6826,Menos de 270 minutos en el torneo
+5668,Robert Lewandowski,Poland,Delantero,Dos puntas,Left Center Forward,1.0000,121.8721,31.8721,2,121.8721,Menos de 270 minutos en el torneo
+23256,Pedro Neto,Portugal,Lateral,Carrilero,Left Wing Back,0.6303,121.7066,49.9677,3,121.7066,Menos de 270 minutos en el torneo
+17042,Andreas Skov Olsen,Denmark,Mediapunta/Extremo,Mediapunta,Right Attacking Midfield,1.0000,121.4923,55.4539,3,121.4923,Menos de 270 minutos en el torneo
+44183,Zurab Davitashvili,Georgia,Mediapunta/Extremo,Extremo,Right Wing,0.6688,121.3828,61.4707,4,121.3828,Menos de 270 minutos en el torneo
+24118,Nico Schlotterbeck,Germany,Central,Central en defensa de cuatro,Left Center Back,1.0000,120.7191,30.7191,2,120.7191,Menos de 270 minutos en el torneo
+49689,Kerem Aktürkoglu,Turkey,Mediapunta/Extremo,Extremo,Left Wing,0.8723,119.2104,62.5594,5,119.2104,Menos de 270 minutos en el torneo
+42106,Gonçalo Inácio,Portugal,Central,Central en defensa de tres,Left Center Back,1.0000,118.9427,28.9427,2,118.9427,Menos de 270 minutos en el torneo
+11603,Mario Pašalić,Croatia,Mediapunta/Extremo,Extremo,Right Wing,0.9935,117.4704,72.4704,3,117.4704,Menos de 270 minutos en el torneo
+34599,Florinel Coman,Romania,Mediapunta/Extremo,Banda,Left Midfield,1.0000,117.1368,0.0000,2,117.1368,Menos de 270 minutos en el torneo
+72512,Valentin Mihai Mihăilă,Romania,Mediapunta/Extremo,Banda,Left Midfield,0.9936,116.0315,50.7748,3,116.0315,Menos de 270 minutos en el torneo
+10336,Álex Grimaldo,Spain,Lateral,Lateral,Left Back,1.0000,115.5484,25.5484,2,115.5484,Menos de 270 minutos en el torneo
+7993,Filip Mladenović,Serbia,Lateral,Carrilero,Left Wing Back,1.0000,113.9032,68.9032,3,113.9032,Menos de 270 minutos en el torneo
+10349,Zeki Celik,Turkey,Lateral,Lateral,Right Back,1.0000,113.7476,23.7476,3,113.7476,Menos de 270 minutos en el torneo
+22352,Lutsharel Geertruida,Netherlands,Lateral,Lateral,Right Back,0.9974,110.5887,20.5887,2,110.5887,Menos de 270 minutos en el torneo
+4664,Sebastian Szymański,Poland,Centrocampista,Interior,Right Center Midfield,1.0000,109.9310,0.0000,2,109.9310,Menos de 270 minutos en el torneo
+32985,Mojmír Chytil,Czech Republic,Delantero,Punta unico,Center Forward,1.0000,109.6822,56.3007,3,109.6822,Menos de 270 minutos en el torneo
+9000,Eberechi Eze,England,Mediapunta/Extremo,Extremo,Left Wing,0.5102,109.2160,109.2160,3,109.2160,Menos de 270 minutos en el torneo
+15859,Bartosz Slisz,Poland,Centrocampista,Pivote unico,Center Defensive Midfield,1.0000,108.8561,36.3479,2,108.8561,Menos de 270 minutos en el torneo
+6374,Nélson Semedo,Portugal,Lateral,Lateral,Right Back,0.9998,107.8801,107.8801,5,107.8801,Menos de 270 minutos en el torneo
+28239,Adam Hložek,Czech Republic,Mediapunta/Extremo,Mediapunta,Left Attacking Midfield,0.6884,106.9652,0.0000,2,106.9652,Menos de 270 minutos en el torneo
+3493,Emre Can,Germany,Centrocampista,Doble pivote,Right Defensive Midfield,1.0000,106.8600,61.8600,4,106.8600,Menos de 270 minutos en el torneo
+114832,Zeno Debast,Belgium,Central,Central en defensa de cuatro,Left Center Back,0.8441,106.6195,16.6195,2,106.6195,Menos de 270 minutos en el torneo
+8830,Andriy Yarmolenko,Ukraine,Mediapunta/Extremo,Banda,Right Midfield,0.9995,105.8218,41.7773,3,105.8218,Menos de 270 minutos en el torneo
+49007,Kwadwo Duah,Switzerland,Delantero,Punta unico,Center Forward,1.0000,105.4976,41.0481,3,105.4976,Menos de 270 minutos en el torneo
+36885,Armando Broja,Albania,Delantero,Punta unico,Center Forward,1.0000,105.3433,33.1385,2,105.3433,Menos de 270 minutos en el torneo
+12041,João Félix,Portugal,Mediapunta/Extremo,Mediapunta,Left Attacking Midfield,1.0000,105.0000,15.0000,2,105.0000,Menos de 270 minutos en el torneo
+6319,Luka Jović,Serbia,Delantero,Dos puntas,Left Center Forward,0.4083,104.8736,104.8736,3,104.8736,Menos de 270 minutos en el torneo
+11416,Jon Gorenc-Stankovic,Slovenia,Centrocampista,Doble pivote,Left Defensive Midfield,0.9127,104.6749,104.6749,4,104.6749,Menos de 270 minutos en el torneo
+9929,Diogo Jota,Portugal,Mediapunta/Extremo,Extremo,Left Wing,0.5088,104.3114,104.3114,3,104.3114,Menos de 270 minutos en el torneo
+39420,Bradley Barcola,France,Mediapunta/Extremo,Extremo,Left Wing,0.9931,103.8926,45.3042,3,103.8926,Menos de 270 minutos en el torneo
+38909,Nicolò Fagioli,Italy,Centrocampista,Pivote unico,Center Defensive Midfield,1.0000,99.2109,15.1215,2,99.2109,Menos de 270 minutos en el torneo
+29163,Josip Juranović,Croatia,Lateral,Lateral,Right Back,0.9160,98.2498,8.2498,2,98.2498,Menos de 270 minutos en el torneo
+12510,Ryan Christie,Scotland,Delantero,Punta unico,Center Forward,0.5539,97.2996,19.0930,3,97.2996,Menos de 270 minutos en el torneo
+46376,Attila Szalai,Hungary,Central,Central en defensa de tres,Left Center Back,1.0000,96.4124,22.0714,2,96.4124,Menos de 270 minutos en el torneo
+29531,Taulant Seferi,Albania,Mediapunta/Extremo,Extremo,Left Wing,1.0000,95.0503,29.6194,2,95.0503,Menos de 270 minutos en el torneo
+29484,Jan Kuchta,Czech Republic,Delantero,Dos puntas,Left Center Forward,0.4792,95.0041,36.6184,2,95.0041,Menos de 270 minutos en el torneo
+3822,Ezri Konsa,England,Central,Central en defensa de tres,Left Center Back,0.8129,93.9565,17.5754,3,93.9565,Menos de 270 minutos en el torneo
+8836,Karol Świderski,Poland,Delantero,Dos puntas,Right Center Forward,0.9920,93.8890,93.8890,3,93.8890,Menos de 270 minutos en el torneo
+32712,Jeremie Frimpong,Netherlands,Mediapunta/Extremo,Extremo,Right Wing,1.0000,91.1432,21.7318,3,91.1432,Menos de 270 minutos en el torneo
+8778,Gernot Trauner,Austria,Central,Central en defensa de cuatro,Right Center Back,1.0000,90.9398,33.6584,2,90.9398,Menos de 270 minutos en el torneo
+30442,Altay Bayındır,Turkey,Portero,Portero,Goalkeeper,1.0000,90.0000,0.0000,1,90.0000,Menos de 270 minutos en el torneo
+21390,Andriy Lunin,Ukraine,Portero,Portero,Goalkeeper,1.0000,90.0000,0.0000,1,90.0000,Menos de 270 minutos en el torneo
+13621,Danilo Pereira,Portugal,Central,Central en defensa de tres,Center Back,1.0000,90.0000,0.0000,1,90.0000,Menos de 270 minutos en el torneo
+35441,David Doudera,Czech Republic,Lateral,Carrilero,Left Wing Back,1.0000,90.0000,0.0000,1,90.0000,Menos de 270 minutos en el torneo
+4127,David Raya,Spain,Portero,Portero,Goalkeeper,1.0000,90.0000,0.0000,1,90.0000,Menos de 270 minutos en el torneo
+31887,Endre Botka,Hungary,Central,Central en defensa de tres,Right Center Back,1.0000,90.0000,0.0000,1,90.0000,Menos de 270 minutos en el torneo
+7004,Gianluca Mancini,Italy,Central,Central en defensa de cuatro,Right Center Back,1.0000,90.0000,0.0000,1,90.0000,Menos de 270 minutos en el torneo
+3378,Iván Balliu,Albania,Lateral,Lateral,Right Back,1.0000,90.0000,0.0000,1,90.0000,Menos de 270 minutos en el torneo
+16489,Nemanja Gudelj,Serbia,Centrocampista,Doble pivote,Left Defensive Midfield,1.0000,90.0000,0.0000,2,90.0000,Menos de 270 minutos en el torneo
+8259,Steven Bergwijn,Netherlands,Mediapunta/Extremo,Extremo,Right Wing,1.0000,90.0000,0.0000,2,90.0000,Menos de 270 minutos en el torneo
+11508,Łukasz Skorupski,Poland,Portero,Portero,Goalkeeper,1.0000,90.0000,0.0000,1,90.0000,Menos de 270 minutos en el torneo
+8792,Mattia Zaccagni,Italy,Mediapunta/Extremo,Extremo,Left Wing,0.8308,89.2627,89.2627,3,89.2627,Menos de 270 minutos en el torneo
+5527,Thomas Delaney,Denmark,Centrocampista,Doble pivote,Left Defensive Midfield,1.0000,87.9082,21.9111,3,87.9082,Menos de 270 minutos en el torneo
+27826,Ondřej Lingr,Czech Republic,Mediapunta/Extremo,Mediapunta,Left Attacking Midfield,0.7738,87.7044,87.7044,3,87.7044,Menos de 270 minutos en el torneo
+3265,Joselu,Spain,Delantero,Punta unico,Center Forward,0.9964,87.3834,18.9800,2,87.3834,Menos de 270 minutos en el torneo
+7693,Bruno Petković,Croatia,Delantero,Punta unico,Center Forward,1.0000,85.9685,21.2178,2,85.9685,Menos de 270 minutos en el torneo
+11000,Taras Stepanenko,Ukraine,Centrocampista,Doble pivote,Left Defensive Midfield,1.0000,82.9260,22.4215,2,82.9260,Menos de 270 minutos en el torneo
+25048,Giacomo Raspadori,Italy,Delantero,Dos puntas,Right Center Forward,0.8389,82.7740,13.3376,2,82.7740,Menos de 270 minutos en el torneo
+8289,Bartosz Salamon,Poland,Central,Central en defensa de tres,Center Back,1.0000,81.6654,0.0000,1,81.6654,Menos de 270 minutos en el torneo
+16510,Benjamin Verbič,Slovenia,Mediapunta/Extremo,Banda,Left Midfield,0.9370,81.1243,81.1243,3,81.1243,Menos de 270 minutos en el torneo
+32547,Micky van de Ven,Netherlands,Lateral,Lateral,Left Back,1.0000,79.5332,79.5332,4,79.5332,Menos de 270 minutos en el torneo
+50729,Andrea Cambiaso,Italy,Mediapunta/Extremo,Extremo,Right Wing,0.7831,79.0654,79.0654,3,79.0654,Menos de 270 minutos en el torneo
+3567,Georginio Wijnaldum,Netherlands,Centrocampista,Doble pivote,Left Defensive Midfield,0.6220,78.6735,78.6735,3,78.6735,Menos de 270 minutos en el torneo
+143859,João Neves,Portugal,Centrocampista,Doble pivote,Right Defensive Midfield,1.0000,78.6210,6.4223,2,78.6210,Menos de 270 minutos en el torneo
+16275,Loïs Openda,Belgium,Delantero,Dos puntas,Left Center Forward,0.9938,78.4675,17.0429,3,78.4675,Menos de 270 minutos en el torneo
+5548,Steven Zuber,Switzerland,Mediapunta/Extremo,Mediapunta,Left Attacking Midfield,0.9673,78.3911,78.3911,2,78.3911,Menos de 270 minutos en el torneo
+30059,Oleksandr Svatok,Ukraine,Central,Central en defensa de tres,Center Back,1.0000,77.1481,0.0000,1,77.1481,Menos de 270 minutos en el torneo
+11383,László Bénes,Slovakia,Centrocampista,Interior,Left Center Midfield,1.0000,75.9675,75.9675,2,75.9675,Menos de 270 minutos en el torneo
+28227,Pavel Šulc,Czech Republic,Centrocampista,Interior,Left Center Midfield,0.5963,75.4590,0.0000,1,75.4590,Menos de 270 minutos en el torneo
+143854,António Silva,Portugal,Central,Central en defensa de tres,Right Center Back,1.0000,75.0061,11.6518,2,75.0061,Menos de 270 minutos en el torneo
+24109,Žan Celar,Slovenia,Delantero,Dos puntas,Right Center Forward,0.7568,74.1188,74.1188,3,74.1188,Menos de 270 minutos en el torneo
+3604,Olivier Giroud,France,Delantero,Punta unico,Center Forward,0.9919,73.3892,73.3892,4,73.3892,Menos de 270 minutos en el torneo
+12306,Dodi Lukebakio,Belgium,Mediapunta/Extremo,Extremo,Right Wing,0.7593,72.3702,17.9659,3,72.3702,Menos de 270 minutos en el torneo
+52089,Srđan Mijailović,Serbia,Lateral,Carrilero,Right Wing Back,1.0000,70.1703,0.0000,1,70.1703,Menos de 270 minutos en el torneo
+3533,Xherdan Shaqiri,Switzerland,Mediapunta/Extremo,Mediapunta,Center Attacking Midfield,0.8310,69.2211,11.6971,2,69.2211,Menos de 270 minutos en el torneo
+45785,Yukhym Konoplya,Ukraine,Lateral,Lateral,Right Back,1.0000,69.0752,0.0000,1,69.0752,Menos de 270 minutos en el torneo
+4760,Ollie Watkins,England,Delantero,Punta unico,Center Forward,1.0000,67.4324,67.4324,3,67.4324,Menos de 270 minutos en el torneo
+5536,Yussuf Poulsen,Denmark,Delantero,Punta unico,Center Forward,0.7363,66.7189,66.7189,4,66.7189,Menos de 270 minutos en el torneo
+18723,Yunus Akgün,Turkey,Mediapunta/Extremo,Extremo,Right Wing,1.0000,66.5508,0.0000,1,66.5508,Menos de 270 minutos en el torneo
+48335,Mohamed Amdouni,Switzerland,Mediapunta/Extremo,Mediapunta,Right Attacking Midfield,0.9085,63.8153,63.8153,4,63.8153,Menos de 270 minutos en el torneo
+12555,Okay Yokuşlu,Turkey,Centrocampista,Doble pivote,Center Defensive Midfield,0.8849,62.7345,62.7345,3,62.7345,Menos de 270 minutos en el torneo
+45023,Bogdan Racovițan,Romania,Central,Central en defensa de cuatro,Left Center Back,0.9983,62.2097,62.2097,2,62.2097,Menos de 270 minutos en el torneo
+5562,Thomas Müller,Germany,Mediapunta/Extremo,Extremo,Left Wing,0.5162,62.0151,62.0151,2,62.0151,Menos de 270 minutos en el torneo
+29989,Yusuf Yazıcı,Turkey,Delantero,Punta unico,Center Forward,0.6484,61.6664,61.6664,2,61.6664,Menos de 270 minutos en el torneo
+16509,Viktor Tsygankov,Ukraine,Mediapunta/Extremo,Extremo,Right Wing,1.0000,61.0746,0.0000,1,61.0746,Menos de 270 minutos en el torneo
+20841,Jakub Piotrowski,Poland,Centrocampista,Interior,Left Center Midfield,1.0000,61.0464,16.0464,2,61.0464,Menos de 270 minutos en el torneo
+135844,Sandro Altunashvili,Georgia,Centrocampista,Interior,Right Center Midfield,1.0000,59.3173,59.3173,2,59.3173,Menos de 270 minutos en el torneo
+133698,Arbër Hoxha,Albania,Mediapunta/Extremo,Extremo,Left Wing,0.9995,59.0612,59.0612,3,59.0612,Menos de 270 minutos en el torneo
+40735,Lazar Samardžić,Serbia,Mediapunta/Extremo,Extremo,Right Wing,0.9827,58.2746,13.2746,2,58.2746,Menos de 270 minutos en el torneo
+12493,Krzysztof Piątek,Poland,Delantero,Dos puntas,Right Center Forward,1.0000,57.8794,0.0000,1,57.8794,Menos de 270 minutos en el torneo
+4286,Callum Styles,Hungary,Centrocampista,Doble pivote,Left Defensive Midfield,1.0000,57.3780,0.0000,1,57.3780,Menos de 270 minutos en el torneo
+20827,Vitalii Mykolenko,Ukraine,Lateral,Carrilero,Left Wing Back,1.0000,56.3854,0.0000,1,56.3854,Menos de 270 minutos en el torneo
+264277,Martin Ádám,Hungary,Delantero,Punta unico,Center Forward,0.6987,55.0556,55.0556,3,55.0556,Menos de 270 minutos en el torneo
+16502,László Kleinheisler,Hungary,Centrocampista,Doble pivote,Right Defensive Midfield,1.0000,54.2887,54.2887,2,54.2887,Menos de 270 minutos en el torneo
+9478,Kenneth McLean,Scotland,Centrocampista,Interior,Left Center Midfield,0.8037,53.9076,53.9076,3,53.9076,Menos de 270 minutos en el torneo
+7982,Taras Wiktorowicz Romanczuk,Poland,Centrocampista,Pivote unico,Center Defensive Midfield,1.0000,53.6521,0.0000,1,53.6521,Menos de 270 minutos en el torneo
+29227,Leonidas Stergiou,Switzerland,Lateral,Carrilero,Right Wing Back,0.9958,53.4834,53.4834,3,53.4834,Menos de 270 minutos en el torneo
+8116,Václav Černý,Czech Republic,Mediapunta/Extremo,Mediapunta,Right Attacking Midfield,1.0000,53.4490,0.0000,1,53.4490,Menos de 270 minutos en el torneo
+52218,Johan Bakayoko,Belgium,Mediapunta/Extremo,Extremo,Right Wing,0.7506,51.3165,51.3165,2,51.3165,Menos de 270 minutos en el torneo
+39143,Matěj Jurásek,Czech Republic,Lateral,Carrilero,Left Wing Back,0.5125,51.1311,51.1311,2,51.1311,Menos de 270 minutos en el torneo
+11990,Youssouf Fofana,France,Centrocampista,Interior,Right Center Midfield,0.9971,50.8942,50.8942,3,50.8942,Menos de 270 minutos en el torneo
+3834,Ivan Toney,England,Delantero,Punta unico,Center Forward,0.9968,48.4300,48.4300,3,48.4300,Menos de 270 minutos en el torneo
+11457,Vincent Sierro,Switzerland,Centrocampista,Doble pivote,Right Defensive Midfield,0.6824,46.9658,46.9658,4,46.9658,Menos de 270 minutos en el torneo
+15546,Matúš Bero,Slovakia,Mediapunta/Extremo,Extremo,Right Wing,0.4744,46.4561,46.4561,2,46.4561,Menos de 270 minutos en el torneo
+7801,Antonín Barák,Czech Republic,Mediapunta/Extremo,Mediapunta,Right Attacking Midfield,0.6513,45.5328,27.4990,3,45.5328,Menos de 270 minutos en el torneo
+8669,Mijat Gaćinović,Serbia,Lateral,Carrilero,Left Wing Back,1.0000,45.0000,45.0000,1,45.0000,Menos de 270 minutos en el torneo
+3097,Pascal Groß,Germany,Centrocampista,Doble pivote,Right Defensive Midfield,1.0000,45.0000,45.0000,1,45.0000,Menos de 270 minutos en el torneo
+6979,Stephan El Shaarawy,Italy,Mediapunta/Extremo,Extremo,Left Wing,1.0000,45.0000,0.0000,1,45.0000,Menos de 270 minutos en el torneo
+3153,Ádám Lang,Hungary,Central,Central en defensa de tres,Right Center Back,1.0000,45.0000,0.0000,1,45.0000,Menos de 270 minutos en el torneo
+7097,Christian Nørgaard,Denmark,Centrocampista,Doble pivote,Right Defensive Midfield,1.0000,44.4945,44.4945,3,44.4945,Menos de 270 minutos en el torneo
+6302,Kasper Dolberg,Denmark,Delantero,Punta unico,Center Forward,1.0000,44.0065,44.0065,2,44.0065,Menos de 270 minutos en el torneo
+8660,George Puscas,Romania,Delantero,Punta unico,Center Forward,1.0000,43.2277,43.2277,2,43.2277,Menos de 270 minutos en el torneo
+16557,Ruslan Malinovskiy,Ukraine,Centrocampista,Doble pivote,Right Center Midfield,0.9792,42.8549,42.8549,3,42.8549,Menos de 270 minutos en el torneo
+5591,Filip Kostić,Serbia,Lateral,Carrilero,Left Wing Back,1.0000,40.9265,0.0000,1,40.9265,Menos de 270 minutos en el torneo
+9640,Jarrod Bowen,England,Mediapunta/Extremo,Extremo,Right Wing,1.0000,40.7155,40.7155,2,40.7155,Menos de 270 minutos en el torneo
+21226,Tomáš Chorý,Czech Republic,Delantero,Punta unico,Center Forward,0.9818,38.8311,38.8311,2,38.8311,Menos de 270 minutos en el torneo
+18797,Ryan Porteous,Scotland,Central,Central en defensa de tres,Right Center Back,1.0000,38.1029,0.0000,1,38.1029,Menos de 270 minutos en el torneo
+130984,Deian Cristian Sorescu,Romania,Mediapunta/Extremo,Banda,Left Midfield,0.8737,38.0536,38.0536,2,38.0536,Menos de 270 minutos en el torneo
+8538,Waldemar Anton,Germany,Central,Central en defensa de cuatro,Left Center Back,0.9982,37.8359,37.8359,2,37.8359,Menos de 270 minutos en el torneo
+46046,Matěj Kovář,Czech Republic,Portero,Portero,Goalkeeper,1.0000,36.8944,36.8944,1,36.8944,Menos de 270 minutos en el torneo
+20043,Norbert Gyömbér,Slovakia,Central,Central en defensa de cuatro,Center Back,0.9201,36.8112,36.8112,2,36.8112,Menos de 270 minutos en el torneo
+38169,Lawrence Shankland,Scotland,Delantero,Punta unico,Center Forward,1.0000,36.1927,36.1927,3,36.1927,Menos de 270 minutos en el torneo
+30839,Vasile Mogos,Romania,Lateral,Lateral,Left Back,1.0000,34.9699,0.0000,1,34.9699,Menos de 270 minutos en el torneo
+24443,Mikkel Damsgaard,Denmark,Mediapunta/Extremo,Extremo,Left Wing,1.0000,34.4285,34.4285,1,34.4285,Menos de 270 minutos en el torneo
+10915,Denis Alibec,Romania,Delantero,Punta unico,Center Forward,0.9731,33.9997,33.9997,2,33.9997,Menos de 270 minutos en el torneo
+7139,Josip Iličić,Slovenia,Delantero,Dos puntas,Left Center Forward,0.5396,32.5827,32.5827,2,32.5827,Menos de 270 minutos en el torneo
+41115,Álex Baena,Spain,Mediapunta/Extremo,Mediapunta,Center Attacking Midfield,1.0000,32.2647,32.2647,2,32.2647,Menos de 270 minutos en el torneo
+28075,Veljko Birmančević,Serbia,Lateral,Carrilero,Right Wing Back,1.0000,32.1690,32.1690,2,32.1690,Menos de 270 minutos en el torneo
+3648,Cenk Tosun,Turkey,Delantero,Punta unico,Center Forward,0.9974,32.0034,32.0034,2,32.0034,Menos de 270 minutos en el torneo
+101821,Darius Dumitru Olaru,Romania,Centrocampista,Interior,Right Center Midfield,1.0000,31.0083,31.0083,2,31.0083,Menos de 270 minutos en el torneo
+44167,Dávid Ďuriš,Slovakia,Mediapunta/Extremo,Extremo,Right Wing,1.0000,30.9829,30.9829,2,30.9829,Menos de 270 minutos en el torneo
+152512,Leopold Querfeld,Austria,Central,Central en defensa de cuatro,Right Center Back,1.0000,30.7449,30.7449,1,30.7449,Menos de 270 minutos en el torneo
+143864,Fermín López,Spain,Mediapunta/Extremo,Mediapunta,Center Attacking Midfield,1.0000,30.2839,30.2839,1,30.2839,Menos de 270 minutos en el torneo
+73886,Zsolt Nagy,Hungary,Lateral,Carrilero,Left Wing Back,1.0000,29.7755,29.7755,2,29.7755,Menos de 270 minutos en el torneo
+85063,Adam Obert,Slovakia,Lateral,Lateral,Left Back,0.8772,29.1918,29.1918,2,29.1918,Menos de 270 minutos en el torneo
+23454,Petr Ševčík,Czech Republic,Mediapunta/Extremo,Mediapunta,Right Attacking Midfield,0.5267,27.6086,27.6086,2,27.6086,Menos de 270 minutos en el torneo
+38803,Gonçalo Ramos,Portugal,Delantero,Punta unico,Center Forward,1.0000,26.6593,26.6593,1,26.6593,Menos de 270 minutos en el torneo
+35242,Maximilian Beier,Germany,Mediapunta/Extremo,Extremo,Left Wing,0.9986,26.4369,26.4369,1,26.4369,Menos de 270 minutos en el torneo
+31892,Oleksandr Zubkov,Ukraine,Mediapunta/Extremo,Banda,Right Midfield,1.0000,25.9555,25.9555,1,25.9555,Menos de 270 minutos en el torneo
+34602,Adrián Rus,Romania,Centrocampista,Doble pivote,Center Defensive Midfield,1.0000,25.5822,25.5822,2,25.5822,Menos de 270 minutos en el torneo
+28453,Michał Skóraś,Poland,Lateral,Carrilero,Right Wing Back,1.0000,25.0725,25.0725,1,25.0725,Menos de 270 minutos en el torneo
+102372,Budu Zivzivadze,Georgia,Delantero,Dos puntas,Right Center Forward,0.9929,24.4263,24.4263,2,24.4263,Menos de 270 minutos en el torneo
+28368,Luka Ivanušec,Croatia,Centrocampista,Interior,Left Center Midfield,1.0000,24.2241,24.2241,1,24.2241,Menos de 270 minutos en el torneo
+142800,Medon Berisha,Albania,Mediapunta/Extremo,Mediapunta,Center Attacking Midfield,1.0000,22.5780,22.5780,1,22.5780,Menos de 270 minutos en el torneo
+9893,Klaus Gjasula,Albania,Centrocampista,Doble pivote,Right Defensive Midfield,1.0000,22.5193,22.5193,1,22.5193,Menos de 270 minutos en el torneo
+40141,Vladyslav Vanat,Ukraine,Delantero,Dos puntas,Right Center Forward,0.9867,22.4542,22.4542,1,22.4542,Menos de 270 minutos en el torneo
+5538,Denis Zakaria,Switzerland,Mediapunta/Extremo,Mediapunta,Right Attacking Midfield,1.0000,22.3252,22.3252,1,22.3252,Menos de 270 minutos en el torneo
+45125,Alexandru Cicâldău,Romania,Centrocampista,Interior,Left Center Midfield,1.0000,21.0697,21.0697,1,21.0697,Menos de 270 minutos en el torneo
+92611,Ernest Muçi,Albania,Mediapunta/Extremo,Extremo,Right Wing,1.0000,20.7801,20.7801,2,20.7801,Menos de 270 minutos en el torneo
+10285,Stuart Armstrong,Scotland,Centrocampista,Interior,Left Center Midfield,0.5149,20.4933,20.4933,1,20.4933,Menos de 270 minutos en el torneo
+23614,Chris Führich,Germany,Mediapunta/Extremo,Extremo,Left Wing,1.0000,20.4789,20.4789,1,20.4789,Menos de 270 minutos en el torneo
+40874,Matheus Nunes,Portugal,Centrocampista,Doble pivote,Right Defensive Midfield,1.0000,20.0948,20.0948,2,20.0948,Menos de 270 minutos en el torneo
+8217,Kingsley Coman,France,Mediapunta/Extremo,Banda,Right Midfield,1.0000,18.6196,18.6196,1,18.6196,Menos de 270 minutos en el torneo
+389882,Kevin Csoboth,Hungary,Lateral,Carrilero,Right Wing Back,1.0000,18.5757,18.5757,2,18.5757,Menos de 270 minutos en el torneo
+290289,Žan Vipotnik,Slovenia,Delantero,Dos puntas,Left Center Forward,1.0000,18.2856,18.2856,1,18.2856,Menos de 270 minutos en el torneo
+5667,Kamil Grosicki,Poland,Mediapunta/Extremo,Banda,Left Midfield,0.9997,17.4918,17.4918,1,17.4918,Menos de 270 minutos en el torneo
+3076,Ayoze Pérez,Spain,Mediapunta/Extremo,Extremo,Left Wing,1.0000,16.7862,16.7862,1,16.7862,Menos de 270 minutos en el torneo
+8211,Benjamin Henrichs,Germany,Lateral,Carrilero,Left Wing Back,1.0000,13.9541,13.9541,1,13.9541,Menos de 270 minutos en el torneo
+46802,Nika Kvekveskiri,Georgia,Centrocampista,Pivote unico,Center Defensive Midfield,0.9791,13.8546,13.8546,1,13.8546,Menos de 270 minutos en el torneo
+8961,Jacob Bruun Larsen,Denmark,Mediapunta/Extremo,Extremo,Right Wing,0.9993,13.3693,13.3693,1,13.3693,Menos de 270 minutos en el torneo
+7087,Saba Lobjanidze,Georgia,Mediapunta/Extremo,Extremo,Right Wing,1.0000,13.0048,13.0048,1,13.0048,Menos de 270 minutos en el torneo
+12625,Borna Sosa,Croatia,Lateral,Lateral,Left Back,1.0000,12.6411,12.6411,1,12.6411,Menos de 270 minutos en el torneo
+63505,Martin Baturina,Croatia,Mediapunta/Extremo,Extremo,Left Wing,1.0000,12.2523,12.2523,1,12.2523,Menos de 270 minutos en el torneo
+8422,Ľubomír Tupta,Slovakia,Mediapunta/Extremo,Extremo,Left Wing,0.9983,11.8485,11.8485,1,11.8485,Menos de 270 minutos en el torneo
+54140,Mirlind Daku,Albania,Delantero,Punta unico,Center Forward,1.0000,11.8265,11.8265,1,11.8265,Menos de 270 minutos en el torneo
+30311,İrfan Can Kahveci,Turkey,Centrocampista,Interior,Left Center Midfield,1.0000,11.4162,11.4162,1,11.4162,Menos de 270 minutos en el torneo
+16931,Lewis Morgan,Scotland,Delantero,Dos puntas,Right Center Forward,0.9943,10.6124,10.6124,1,10.6124,Menos de 270 minutos en el torneo
+33281,Joshua Zirkzee,Netherlands,Mediapunta/Extremo,Mediapunta,Center Attacking Midfield,0.7892,10.4197,10.4197,2,10.4197,Menos de 270 minutos en el torneo
+16514,Sergiy Sydorchuk,Ukraine,Centrocampista,Pivote unico,Center Defensive Midfield,1.0000,9.4921,9.4921,1,9.4921,Menos de 270 minutos en el torneo
+131243,Deniz Undav,Germany,Mediapunta/Extremo,Mediapunta,Center Attacking Midfield,1.0000,9.3427,9.3427,1,9.3427,Menos de 270 minutos en el torneo
+163610,Leo Sauer,Slovakia,Mediapunta/Extremo,Extremo,Left Wing,1.0000,8.6008,8.6008,1,8.6008,Menos de 270 minutos en el torneo
+5673,Bartosz Bereszyński,Poland,Central,Central en defensa de tres,Right Center Back,1.0000,8.3346,8.3346,1,8.3346,Menos de 270 minutos en el torneo
+24284,Giorgi Kvilitaia,Georgia,Delantero,Punta unico,Center Forward,1.0000,6.9075,6.9075,1,6.9075,Menos de 270 minutos en el torneo
+149576,Semih Kılıçsoy,Turkey,Mediapunta/Extremo,Mediapunta,Center Attacking Midfield,0.9827,6.8178,6.8178,1,6.8178,Menos de 270 minutos en el torneo
+50329,Dániel Gazdag,Hungary,Delantero,Dos puntas,Left Center Forward,1.0000,6.2909,6.2909,1,6.2909,Menos de 270 minutos en el torneo
+101806,David Brekalo,Slovenia,Central,Central en defensa de cuatro,Left Center Back,0.8691,5.8130,5.8130,2,5.8130,Menos de 270 minutos en el torneo
+32688,Charles De Ketelaere,Belgium,Delantero,Dos puntas,Right Center Forward,0.9042,5.2590,5.2590,1,5.2590,Menos de 270 minutos en el torneo
+4813,Andreas Weimann,Austria,Mediapunta/Extremo,Extremo,Right Wing,1.0000,5.1113,5.1113,1,5.1113,Menos de 270 minutos en el torneo
+28104,Anthony Gordon,England,Mediapunta/Extremo,Extremo,Left Wing,1.0000,4.7288,4.7288,1,4.7288,Menos de 270 minutos en el torneo
+36911,Maksym Taloverov,Ukraine,Centrocampista,Interior,Left Center Midfield,1.0000,3.7828,3.7828,1,3.7828,Menos de 270 minutos en el torneo
+49445,Michael Folorunsho,Italy,Mediapunta/Extremo,Extremo,Left Wing,1.0000,3.4837,3.4837,1,3.4837,Menos de 270 minutos en el torneo
+3311,Daley Blind,Netherlands,Mediapunta/Extremo,Extremo,Left Wing,1.0000,3.0441,3.0441,1,3.0441,Menos de 270 minutos en el torneo
+21880,Brian Brobbey,Netherlands,Mediapunta/Extremo,Extremo,Right Wing,1.0000,2.2382,2.2382,1,2.2382,Menos de 270 minutos en el torneo
+12326,Renato Steffen,Switzerland,Lateral,Carrilero,Left Wing Back,1.0000,0.6621,0.6621,1,0.6621,Menos de 270 minutos en el torneo
+6941,Jasmin Kurtič,Slovenia,Delantero,Dos puntas,Left Center Forward,1.0000,0.5068,0.5068,1,0.5068,Menos de 270 minutos en el torneo

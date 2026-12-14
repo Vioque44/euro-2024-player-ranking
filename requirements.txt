@@ -1,0 +1,9 @@
+# Lo que importa el codigo de euro2024/ y main.py. Probado con Python 3.12.
+# Versiones exactas de todo el entorno, transitivas incluidas: constraints.txt
+#   pip install -r requirements.txt -c constraints.txt
+numpy==1.26.4
+pandas==2.3.3
+pyarrow==19.0.1         # lectura y escritura de parquet
+requests==2.34.2
+scikit-learn==1.10.0    # LogisticRegression(alpha=...) exige la 1.10 o posterior
+scipy==1.17.1

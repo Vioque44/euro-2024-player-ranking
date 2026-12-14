@@ -1,0 +1,7 @@
+grupo,jugadores,margen_nota,margen_puesto,primero_se_mantiene,tres_primeros_se_mantienen
+Portero,21,20.4273,7.5000,0.3575,0.5092
+Central,46,12.4337,11.5000,0.4725,0.6475
+Lateral,30,11.6719,5.5125,0.0150,0.4058
+Centrocampista,32,11.6288,6.5125,0.5225,0.6075
+Mediapunta/Extremo,29,13.8123,5.5250,0.2550,0.5233
+Delantero,16,18.4623,5.5000,0.6250,0.5333

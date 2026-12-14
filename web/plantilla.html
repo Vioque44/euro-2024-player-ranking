@@ -1,0 +1,968 @@
+<!DOCTYPE html>
+<html lang="en" class="sin-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Euro 2024 Player Performance Analysis</title>
+<meta name="description" content="Who played best at UEFA Euro 2024, position by position: a rating of {{jugadores_ranking}} players built from the event data of all {{partidos}} matches, with its method, its uncertainty and its limits.">
+<meta name="theme-color" content="#0e1113">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Euro 2024 Player Performance Analysis">
+<meta property="og:description" content="A rating of what each player did at Euro 2024, within his position, from StatsBomb open event data. Rankings, an XI built from them, player profiles, interactive charts and the method behind them.">
+<link rel="icon" href="img/icono.svg" type="image/svg+xml">
+<link rel="stylesheet" href="css/sitio.css">
+<link rel="stylesheet" href="css/graficos.css">
+</head>
+<body>
+<a class="saltar" href="#overview">Skip to content</a>
+
+<header class="cabecera">
+  <div class="contenedor">
+    <a class="marca" href="#top" aria-label="Euro 2024 Player Performance Analysis, back to top"><i></i><b>Euro 2024</b><span>Player Performance Analysis</span></a>
+    <button class="menu-boton" type="button" aria-expanded="false" aria-controls="navegacion">Menu</button>
+    <nav class="navegacion" id="navegacion" aria-label="Sections">
+      <a href="#overview">Overview</a>
+      <a href="#methodology">Methodology</a>
+      <a href="#rankings">Rankings</a>
+      <a href="#xi">The XI</a>
+      <a href="#players">Players</a>
+      <a href="#analysis">Data Analysis</a>
+      <a href="#decisions">Decisions &amp; Challenges</a>
+      <a href="#conclusions">Conclusions</a>
+      <a href="#about">About</a>
+    </nav>
+    <a class="github" href="{{web_repositorio}}" target="_blank" rel="noopener" data-repositorio><svg class="marca-github" viewBox="0 0 16 16" aria-hidden="true"><path fill="currentColor" d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.013 8.013 0 0 0 16 8c0-4.42-3.58-8-8-8z"/></svg><span>GitHub</span></a>
+  </div>
+  <div class="avance" aria-hidden="true"></div>
+</header>
+
+<main>
+
+<!-- ============================================================ PORTADA -->
+<section class="portada" id="top" aria-labelledby="titulo">
+  <div class="portada-fondo" aria-hidden="true">
+    <img src="img/portada-1920.jpg" srcset="img/portada-1280.jpg 1280w, img/portada-1920.jpg 1920w" sizes="100vw" alt="" fetchpriority="high">
+  </div>
+  <svg class="portada-lineas" viewBox="0 0 600 600" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true">
+    <circle cx="300" cy="300" r="118"/><circle cx="300" cy="300" r="3" fill="currentColor"/>
+    <path d="M0 300h600M40 40h520v520H40z"/>
+    <path d="M160 40v96h280V40M230 40v40h140V40M160 560v-96h280v96M230 560v-40h140v40"/>
+    <path d="M250 136a60 60 0 0 0 100 0M250 464a60 60 0 0 1 100 0"/>
+  </svg>
+  <div class="portada-cuerpo contenedor">
+    <p class="antetitulo">UEFA Euro 2024 &nbsp;·&nbsp; Germany &nbsp;·&nbsp; {{web_inicio}} – {{web_fin}}</p>
+    <h1 id="titulo"><span>Euro 2024</span><span class="hueca">Player Performance</span><span class="verde">Analysis</span></h1>
+    <div class="portada-pie">
+      <p class="entradilla">Who played best at Euro 2024, position by position? A rating of what each player did in the tournament, built from the event data of all {{partidos}} matches. It describes performance in this competition; it does not estimate how good a player is.</p>
+      <div class="portada-acciones">
+        <a class="boton" href="#rankings">Explore the rankings <span class="flecha"></span></a>
+        <a class="boton boton-linea" href="#methodology">Read the method</a>
+        <a class="boton boton-linea" href="{{web_repositorio}}" target="_blank" rel="noopener" data-repositorio><svg class="marca-github" viewBox="0 0 16 16" aria-hidden="true"><path fill="currentColor" d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.013 8.013 0 0 0 16 8c0-4.42-3.58-8-8-8z"/></svg>Code on GitHub</a>
+      </div>
+    </div>
+  </div>
+  <div class="contenedor">
+    <dl class="indicadores">
+      <div><dt>Matches</dt><dd data-contar>{{partidos}}</dd></div>
+      <div><dt>Players<span class="largo"> who took the field</span></dt><dd data-contar>{{jugadores_con_minutos}}</dd></div>
+      <div><dt>Ranked players</dt><dd data-contar>{{jugadores_ranking}}</dd></div>
+      <div><dt>Positions<span class="largo">, each with its own ranking</span></dt><dd data-contar>{{web_puestos}}</dd></div>
+      <div><dt>Statistics<span class="largo"> in the templates</span></dt><dd data-contar>{{web_estadisticas}}</dd></div>
+      <div><dt>Simulations<span class="largo"> run to test the order</span></dt><dd data-contar>{{web_replicas}}</dd></div>
+    </dl>
+  </div>
+</section>
+
+<section class="lideres" aria-labelledby="lideres-titulo">
+  <div class="contenedor">
+    <div class="lideres-cab">
+      <h2 class="antetitulo" id="lideres-titulo">First in each position</h2>
+      <p class="nota-pie">Rating out of 100, compared only with the ranked players of the same position. The order is not firm: when the ranking is recalculated {{web_replicas}} times, each time with every player's matches drawn again at random, the player in first place stays first in between {{web_primero_min}} and {{web_primero_max}} of them, depending on the position.</p>
+    </div>
+    <div class="lideres-lista" id="lideres"></div>
+  </div>
+</section>
+
+<!-- ============================================================ 01 OVERVIEW -->
+<section class="seccion" id="overview" aria-labelledby="overview-t">
+  <div class="contenedor">
+    <header class="seccion-cab aparece">
+      <p class="rotulo"><span class="num">01</span><span class="antetitulo">Project overview</span></p>
+      <h2 id="overview-t">What the project measures</h2>
+      <p class="entradilla">A rating whose every step can be read and rerun: which statistics count in each position, how much each thing weighs, how firm the resulting order is, and what it cannot say.</p>
+    </header>
+
+    <div class="dos">
+      <div class="prosa aparece">
+        <p><strong>The tournament.</strong> UEFA Euro 2024 was played in Germany between {{web_inicio}} and {{web_fin}}: {{web_equipos}} national teams, {{partidos}} matches and a final that ended {{web_final}}. {{jugadores_con_minutos}} players took the field.</p>
+        <p><strong>The problem.</strong> When it ended, six teams of the tournament were published: UEFA's and those of five statistics sites. They hardly agree with each other on centre backs or on the striker, and none explains its formula. A single number per player hides three choices nobody publishes: what is asked of each position, how much each thing weighs, and how much of the result is chance. With three to seven matches per player, chance is large.</p>
+        <p><strong>The objective.</strong> Rate what each player did at Euro 2024, within his position, from StatsBomb's open event data, in a way anyone can check step by step.</p>
+        <p><strong>What "performance" means here.</strong> What a player did per 90 minutes in the things his position is asked to do, compared with the other players of that position who played enough. That is 90 % of the rating. The other 10 % is how much of the tournament he played. It is a description of {{partidos}} matches, not a measure of ability, potential or price. The terms used on the page are explained at the start of the <a href="#terms">method</a>.</p>
+      </div>
+      <div class="aparece">
+        <h3 class="titulillo" style="margin-bottom:12px">Questions the analysis answers</h3>
+        <ol class="listado">
+          <li>Who played best in each position?</li>
+          <li>How firm is that order: how much would it move if the same players' matches were drawn again?</li>
+          <li>What actually decides the order in each position, beyond the declared weights?</li>
+          <li>Which players had a lower market value than is usual for their age, position and league, and still finished in the top third of their position?</li>
+          <li>Does the ranking agree with the teams of the tournament published at the time, and what does that agreement prove?</li>
+        </ol>
+        <p class="aviso-caja" style="margin-top:22px"><strong>There is no overall table.</strong> Ratings are comparable inside a position, not between positions: the first goalkeeper, {{portero_1}}, and the first striker, {{delantero_1}}, are measured on different things. The classification is six rankings.</p>
+      </div>
+    </div>
+
+    <div class="bloque aparece">
+      <h3 class="titulillo" style="margin-bottom:26px">From raw events to results</h3>
+      <ol class="proceso">
+        <li><span class="paso-num">01</span><h3>Data</h3><p>Events and line-ups of the {{partidos}} matches from StatsBomb Open Data, at a fixed version. A wider sample of 1,865 matches to calibrate two tools: the goalkeeper model and the possession adjustment. Market values from Transfermarkt.</p></li>
+        <li><span class="paso-num">02</span><h3>Preparation</h3><p>Minutes rebuilt from the events, every action counted in the position occupied at that moment, counts turned into values per 90 minutes and rates, defensive actions adjusted for possession (a team without the ball has more to defend).</p></li>
+        <li><span class="paso-num">03</span><h3>Analysis</h3><p>A model of how likely each shot on target was to go in, to judge goalkeepers, checked on {{modelo_tiros}} shots. How much each defensive action depends on possession, measured by comparing each player with himself across matches.</p></li>
+        <li><span class="paso-num">04</span><h3>Classification</h3><p>Each statistic turned into a percentile inside the position, grouped in blocks with stated weights, plus participation, and {{web_replicas}} simulations that draw each player's matches again at random to measure how firm the order is.</p></li>
+        <li><span class="paso-num">05</span><h3>Results</h3><p>Six rankings, the undervalued players, the comparison with the published teams of the tournament, and the {{web_estadisticas_en_plantillas}} statistics of the six position templates, with each player's value and percentile, so every rating can be traced.</p></li>
+      </ol>
+    </div>
+
+    <div class="bloque dos-iguales aparece">
+      <div>
+        <h3 class="titular">Two more results come out of the ranking</h3>
+        <dl class="hechos" style="margin-top:16px">
+          <div><dt>Undervalued players</dt><dd>Before the tournament their market value was two thirds or less of what is usual for a player of their age, position and league, and they finished in the top third of their position. There are {{infravalorados}}.</dd></div>
+          <div><dt>Published teams</dt><dd>The ranking set against the six teams of the tournament published when it ended. Between them they name {{onces_jugadores}} different players for 66 places.</dd></div>
+        </dl>
+      </div>
+      <div>
+        <h3 class="titular">Where it comes from</h3>
+        <div class="prosa-menor" style="margin-top:16px">
+          <p>The project started as a course assignment; the original notebook is kept in the repository as it was handed in and is not part of the method. It was rebuilt as a program that downloads the data, recomputes every table exactly and tests its own definitions.</p>
+          <p>Every methodological decision is recorded in a log with its reason, the alternatives considered and what an internal review found. Not every objection was accepted.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================ 02 METHODOLOGY -->
+<section class="seccion" id="methodology" aria-labelledby="methodology-t">
+  <div class="contenedor">
+    <header class="seccion-cab aparece">
+      <p class="rotulo"><span class="num">02</span><span class="antetitulo">Dataset &amp; methodology</span></p>
+      <h2 id="methodology-t">Data and method</h2>
+      <p class="entradilla">No data provider publishes how much each statistic weighs, and these data are too few to learn the weights from results. So the weights are chosen and stated openly, applied to percentiles inside each position, and how much the result could move is measured.</p>
+    </header>
+
+    <div class="aparece" id="terms" style="margin-bottom:56px">
+      <h3 class="titular">Terms used on this page</h3>
+      <div class="dos-iguales" style="margin-top:16px">
+        <dl class="hechos">
+          <div><dt>Rating</dt><dd>The number beside each player, from 0 to 100: 90% play rating and 10% participation. It only compares players of the same position.</dd></div>
+          <div><dt>Play rating</dt><dd>How well he did the things his position is asked to do, per 90 minutes, compared with the ranked players of his position: the weighted mean of his block ratings.</dd></div>
+          <div><dt>Participation</dt><dd>How much of the tournament he played. A full match counts 1 and half a match 0.5; the total becomes a percentile within his position.</dd></div>
+          <div><dt>Percentile</dt><dd>The share of the ranked players of his position he beats on a statistic. 80 means better than 80% of them; 50 is the middle.</dd></div>
+          <div><dt>Per 90</dt><dd>A count divided by his minutes and multiplied by 90, so that a substitute and a starter can be compared.</dd></div>
+          <div><dt>Rate</dt><dd>Successes out of attempts, such as aerial duels won out of those contested. Below {{intentos_minimos}} attempts it does not count.</dd></div>
+          <div><dt>Template and block</dt><dd>A template is the list of statistics a position is judged on. A block is a group of them, such as defending, with its weight.</dd></div>
+          <div><dt>Top third</dt><dd>The best third of a position by rating. The percentage beside it is the share of simulations in which the player stays there.</dd></div>
+          <div><dt>Simulation</dt><dd>The ranking recalculated with each player's matches drawn again at random from the ones he played. {{web_replicas}} of them show how much the order depends on which matches are counted.</dd></div>
+        </dl>
+        <dl class="hechos">
+          <div><dt>Margin</dt><dd>How far a typical rating, or place, moves across the simulations. Two players closer than the margin of their position cannot be told apart.</dd></div>
+          <div><dt>xG (expected goals)</dt><dd>The chance that a shot ends in a goal, judged from many similar shots: 0.3 means that three in ten such shots go in. Non-penalty xG leaves penalties out.</dd></div>
+          <div><dt>xA (expected assists)</dt><dd>The xG of the shots that a player's passes set up.</dd></div>
+          <div><dt>xG build-up</dt><dd>The xG of the attacks a player takes part in, leaving out the shot and the pass just before it.</dd></div>
+          <div><dt>Possession-adjusted</dt><dd>Scaled for how much of the ball the opponent had: a team without the ball has more chances to defend.</dd></div>
+          <div><dt>Post-shot model</dt><dd>How likely a shot on target was to go in once its placement on the goal is known. It is how goalkeepers are judged.</dd></div>
+          <div><dt>Goals prevented</dt><dd>For a goalkeeper, the goals the post-shot model expected from the shots on target he faced minus the goals he conceded.</dd></div>
+          <div><dt>Correlation</dt><dd>How closely two figures move together, from −1 to 1: 0 is no relation, 1 means they always rise together, −1 that one falls when the other rises.</dd></div>
+          <div><dt>Median</dt><dd>The middle value: half the players are above it and half below.</dd></div>
+          <div><dt>pp (percentage points)</dt><dd>The difference between two percentages: from 70% to 72% is +2 pp.</dd></div>
+        </dl>
+      </div>
+    </div>
+
+    <div class="aparece">
+      <h3 class="titular">The data</h3>
+      <div class="dos-iguales" style="margin-top:16px">
+        <dl class="hechos">
+          <div><dt>Events</dt><dd>StatsBomb Open Data: every event and line-up of the {{partidos}} matches, read at a fixed version of the repository (commit <code>4b73468</code>).<small>Downloaded when the program runs. Not redistributed: the licence does not allow it.</small></dd></div>
+          <div><dt>Wider sample</dt><dd>1,865 matches of the open data: Euro 2024 plus two World Cups, Euro 2020, Copa América 2024, the Africa Cup of Nations 2023 and five league seasons of 2015/16.<small>Used only to calibrate two tools, the goalkeeper model and the possession adjustment. The ratings use Euro 2024 alone.</small></dd></div>
+          <div><dt>Market values</dt><dd>Transfermarkt values, age and club from <code>dcaribou/transfermarkt-datasets</code> (CC0), with valuations up to 12 June 2026.<small>{{sin_cruzar}} of the {{jugadores_con_minutos}} players is not in that source.</small></dd></div>
+          <div><dt>Published teams</dt><dd>The six teams of the tournament (UEFA, Opta, WhoScored, FotMob, Flashscore, Sofascore), transcribed with their sources.</dd></div>
+        </dl>
+        <dl class="hechos">
+          <div><dt>Players</dt><dd>{{jugadores_con_minutos}} took the field; {{jugadores_ranking}} reach the minutes the ranking asks for.</dd></div>
+          <div><dt>Variables</dt><dd>Counts of what each player did (shots, passes by type, carries, duels, pressures, goalkeeper actions), the same per 90 minutes, and rates from 0 to 1. {{web_estadisticas}} of them enter the six position templates, grouped in {{web_bloques}} blocks such as defending or chance creation.</dd></div>
+          <div><dt>Types</dt><dd>Event counts; model estimates (StatsBomb's xG, the project's post-shot model, the expected completion of each goalkeeper pass); percentiles from 0 to 100; categories such as position, role and league level.</dd></div>
+        </dl>
+      </div>
+    </div>
+
+    <div class="bloque aparece">
+      <div class="dos">
+        <h3 class="titular">The workflow, step by step</h3>
+        <p class="prosa-menor">One command runs ten steps. Each one checks its inputs first and rebuilds whatever is missing or was made with another version of the code. Select a step to see what it reads and what it leaves.</p>
+      </div>
+      <div class="flujo" id="flujo">
+        <div class="flujo-lienzo"><svg id="flujo-svg" viewBox="0 0 1080 400" role="group" aria-label="Pipeline of the project: ten steps and their dependencies"></svg></div>
+        <div class="flujo-detalle" id="flujo-detalle" aria-live="polite"></div>
+      </div>
+        <ol id="flujo-pasos" hidden>
+          <li data-id="datos" data-x="100" data-y="85" data-de="" data-nombre="Download"><b>Reads</b> StatsBomb Open Data at a fixed commit: the events and line-ups of the {{partidos}} matches. <b>Leaves</b> the events, the line-ups and <code>partidos.csv</code>. Nothing is downloaded twice.</li>
+          <li data-id="muestra" data-x="100" data-y="315" data-de="" data-nombre="Wider sample"><b>Reads</b> 1,814 more matches from ten other competitions. <b>Leaves</b> each one reduced to compact tables; the original files are only deleted if asked.</li>
+          <li data-id="porteros" data-x="320" data-y="315" data-de="muestra" data-nombre="Shot-stopping model"><b>Fits</b> a logistic regression on the shots on target of the wider sample, the 2018 World Cup apart (pre-shot xG, placement on the goal, height, distance, header), and checks it on {{modelo_tiros}} shots, each valued by a model that has not seen it; and the expected completion of goalkeeper passes by length, height, pressure and type of restart. <b>Leaves</b> the goalkeeper tables.</li>
+          <li data-id="jugadores" data-x="320" data-y="85" data-de="datos,porteros" data-nombre="Players"><b>Rebuilds</b> minutes from the events and the position occupied at each moment; counts every action there; turns counts into per-90 values and rates; adjusts defensive actions for the opponent's possession. <b>Leaves</b> <code>jugadores.csv</code>.</li>
+          <li data-id="indice" data-x="550" data-y="85" data-de="jugadores,porteros" data-nombre="Rating and ranking"><b>Computes</b> percentiles inside each position, block ratings, the play rating, participation and the rating; runs {{web_replicas}} simulations, each with every player's matches drawn again at random. <b>Leaves</b> <code>ranking.csv</code>, <code>detalle.csv</code>, <code>pesos.csv</code>, <code>margen_por_puesto.csv</code>, <code>notas_partido.csv</code>, <code>otros_puestos.csv</code>, <code>fuera_del_ranking.csv</code> and the checks of the two tools calibrated on the wider sample.</li>
+          <li data-id="mercado" data-x="550" data-y="315" data-de="jugadores" data-nombre="Market values"><b>Matches</b> each player with Transfermarkt by name and nationality (three by hand), and takes his value before the tournament and at four later checkpoints. <b>Leaves</b> <code>mercado.csv</code>.</li>
+          <li data-id="onces" data-x="790" data-y="85" data-de="indice" data-nombre="Published teams"><b>Sets</b> the ranking against the six teams of the tournament, and against orderings by minutes, by matches and by play alone. <b>Leaves</b> <code>onces.csv</code> and <code>onces_resumen.csv</code>.</li>
+          <li data-id="infravalorados" data-x="790" data-y="315" data-de="indice,mercado" data-nombre="Undervalued"><b>Fits</b> a regression of the logarithm of the value on age, age squared, position and league, twice (leagues apart and grouped). <b>Leaves</b> <code>valor_esperado.csv</code>, <code>infravalorados.csv</code> and the follow-up.</li>
+          <li data-id="cifras" data-x="985" data-y="120" data-de="indice,onces,infravalorados" data-nombre="Figures"><b>Computes</b> every figure of the README from the published tables and rebuilds the README from a template. A test fails if the published file is not the generated one.</li>
+          <li data-id="web" data-x="985" data-y="270" data-de="cifras" data-nombre="This page"><b>Gathers</b> the published tables into the data file this page reads and fills the page's template with the same figures. No number on this page is typed by hand.</li>
+        </ol>
+    </div>
+
+    <div class="bloque">
+      <div class="dos">
+        <div class="aparece pegado">
+          <h3 class="titular">How a player is rated</h3>
+          <div class="prosa" style="margin-top:14px">
+            <p><strong>1. Minutes and position.</strong> Time on the pitch is rebuilt from the starting line-up, substitutions and red cards. A full match is 90 minutes whatever the added time. Every action counts in the position the player occupied at that moment, and he is rated in the position where he played most. If he spent under 90 minutes in another position, those minutes are added to the main one; that applies to {{con_ratos_sueltos}} ranked players.</p>
+            <p><strong>2. Who is ranked.</strong> At least {{web_minutos_minimos}} minutes in the tournament, the length of the three group matches, and at least {{web_minutos_en_el_puesto}} of them in his position: {{jugadores_ranking}} of the {{jugadores_con_minutos}} players.</p>
+            <p><strong>3. Statistics.</strong> Counts become values per 90 minutes, so a substitute and a starter can be compared, or rates: successes out of attempts. A rate needs at least {{intentos_minimos}} attempts to count; below that it is left out for that player and his block comes from the others. {{jugadores_con_un_porcentaje_sin_contar}} ranked players have at least one rate left out.</p>
+            <p><strong>4. Normalisation.</strong> Each statistic becomes the player's percentile among the ranked players of his position: 80 means he did better than 80% of them. In each block the percentiles are averaged, and that average is turned into a percentile again: his block rating. That second step gives every block the same spread before the weights are applied; without it, a block whose statistics disagree with each other would count less than its weight.</p>
+            <p><strong>5. Rating.</strong> The play rating is the weighted mean of the block ratings, with the weights of his position. The rating is 90% play rating and 10% participation: how much of the tournament he played (a full match counts 1, half a match 0.5), as a percentile within his position.</p>
+            <p><strong>6. Simulations.</strong> A rating rests on {{web_partidos_min}} to {{web_partidos_max}} matches, so one very good or very poor game weighs a lot. To see how much, the ranking is recalculated {{web_replicas}} times. Each of these simulations gives every player a new set of matches drawn at random from the ones he actually played: as many as he played, so one match can count twice and another not at all. No match is invented. A player who keeps his place in nearly all of them does not depend on which matches are counted; one who moves a lot does. {{web_firme_nombre}} is in the top third of the {{web_firme_puesto}} in {{web_firme_veces}} of the {{web_replicas}} simulations; {{web_dudoso_nombre}}, who also carries the top-third label among the {{web_dudoso_puesto}}, in {{web_dudoso_veces}}.</p>
+            <p><strong>7. Margin.</strong> In nine of every ten simulations, the rating of a typical player stays inside a band that reaches {{margen_nota_min}} to {{margen_nota_max}} points to either side, and his place {{margen_puesto_min}} to {{margen_puesto_max}} places, depending on the position. That reach is the margin of the position: two players closer than it cannot be told apart.</p>
+          </div>
+        </div>
+        <div class="aparece">
+          <div class="filtros" style="margin-bottom:14px">
+            <label class="campo"><span>Worked example</span><select id="ejemplo-jugador" aria-label="Player of the worked example"></select></label>
+          </div>
+          <div id="ejemplo"></div>
+          <p class="nota-pie" style="margin-top:12px">Block ratings and weights are those of <code>detalle.csv</code>; the sum is the play rating of <code>ranking.csv</code>. Figures are rounded for display.</p>
+
+          <h3 class="titular" style="margin-top:44px">What is asked of each position</h3>
+          <p class="prosa-menor" style="margin-top:10px">The statistics of each position come from the templates that analytics companies (Hudl StatsBomb, Driblab, TransferRoom) publish for that position, keeping those that can be computed from the open data. Inside a block every statistic counts the same.</p>
+          <div class="pestanas" role="tablist" id="plantilla-pestanas" style="margin-top:14px"></div>
+          <div id="plantilla"></div>
+        </div>
+      </div>
+    </div>
+
+    <div class="bloque dos-iguales">
+      <div class="aparece">
+        <h3 class="titular">Cleaning, definitions and missing values</h3>
+        <dl class="hechos" style="margin-top:16px">
+          <div><dt>Empty is not zero</dt><dd>A statistic with no attempts, or with fewer than {{intentos_minimos}}, does not count for that player. It is never replaced by zero or by an average.</dd></div>
+          <div><dt>Pass accuracy</dt><dd>Over passes attempted: the {{pases_que_no_son_intentos}} balls put out for an injury or with no recorded outcome are not attempts.</dd></div>
+          <div><dt>Fouls won</dt><dd>Only when attacking. StatsBomb marks {{faltas_recibidas_defendiendo}} of the {{faltas_recibidas}} fouls won as won by a player who is defending; they say nothing about dribbling or hold-up play.</dd></div>
+          <div><dt>Blocks</dt><dd>The defensive ones. The {{bloqueos_ofensivos}} made by an attacker getting in the way of a clearance are counted apart.</dd></div>
+          <div><dt>Penalties</dt><dd>Goals minus what was expected: scoring one adds 0.22 goals, missing one takes 0.78 away. Expected goals and shots stay penalty-free. Shoot-outs do not count.</dd></div>
+          <div><dt>Possession</dt><dd>A team without the ball has more to defend, so each defensive action is scaled, match by match, towards what it would be with the ball shared evenly: <code>action × (0.5 / opponent's possession) ^ exponent</code>, with the exponent the data show for each action (0 is no adjustment, 1 a fully proportional one).</dd></div>
+          <div><dt>Market data</dt><dd>A valuation older than May 2024 is marked as old and not used. The source gives every club its country's top division, even in a year it played in the second; the league is taken from the matches the club played in 2023/24.</dd></div>
+        </dl>
+      </div>
+      <div class="aparece">
+        <h3 class="titular">Techniques actually used</h3>
+        <dl class="hechos" style="margin-top:16px">
+          <div><dt>Index</dt><dd>Midpoint percentiles inside the position and a weighted mean with declared weights. No weights are learned.</dd></div>
+          <div><dt>Resampling</dt><dd>Bootstrap by match: the {{web_replicas}} simulations, each drawing every player's matches again with replacement, with a fixed seed. They give the margin of each position and the share of simulations in which a player is in the top third.</dd></div>
+          <div><dt>Logistic regression</dt><dd>The post-shot model for goalkeepers, checked only on shots it was not fitted on (cross-validation).</dd></div>
+          <div><dt>Linear regression</dt><dd>What market value is usual for a player's profile: the logarithm of the value on age, age squared, position and league, on {{valor_jugadores_de_la_regresion}} outfield players. It does not use the rating.</dd></div>
+          <div><dt>Within-player comparison</dt><dd>How each defensive action grows with the opponent's possession, comparing each player with himself across the wider sample.</dd></div>
+          <div><dt>Not used</dt><dd>No clustering, no neural models, no weights learned from results, no shrinkage of ratings towards the average. Two of those were tried and dropped; see the decisions below.</dd></div>
+        </dl>
+      </div>
+    </div>
+
+    <div class="bloque">
+      <h3 class="titular aparece">Two tools calibrated on the wider sample</h3>
+      <p class="prosa-menor aparece" style="margin-top:12px">Two adjustments need more matches than the {{partidos}} of the tournament to be estimated. Both describe how football works, not how good these players are. The competitions were not collected with the same criteria, so everything compared across them is compared inside each player or inside each competition.</p>
+      <div class="dos-iguales" style="margin-top:28px">
+        <figure class="figura aparece" id="fig-posesion">
+          <figcaption><h4>Does the adjustment remove the link between defending and not having the ball?</h4><p>Correlation of each action per 90 with his team's possession, inside the same player, before and after the adjustment. Below zero, the more his team has the ball, the less he defends; near zero after the adjustment, the link is gone. All outfield players of the wider sample.</p></figcaption>
+          <div class="lienzo"></div>
+          <p class="nota-pie">A proportional adjustment, or the sigmoid StatsBomb published in 2014, overcorrects and ends up rewarding dominant teams. Pressure regains and counterpressures are not adjusted: they do not grow with the opponent's possession.</p>
+        </figure>
+        <figure class="figura aparece" id="fig-modelo">
+          <figcaption><h4>Does the post-shot model beat pre-shot xG on shots on target?</h4><p>Log loss on {{modelo_tiros}} shots on target of the wider sample, penalties apart: how far the predicted chances of a goal are from what happened. Lower is better.</p></figcaption>
+          <div class="lienzo"></div>
+          <p class="nota-pie">The open data only carry pre-shot xG, which cannot tell a shot into the top corner from one at the keeper. Recalibrated pre-shot xG is the fair comparison. At Euro 2024 the model expected {{modelo_euro_esperados}} goals from the shots on target and {{modelo_euro_goles}} went in.</p>
+        </figure>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================ 03 RANKINGS -->
+<section class="seccion" id="rankings" aria-labelledby="rankings-t">
+  <div class="contenedor">
+    <header class="seccion-cab aparece">
+      <p class="rotulo"><span class="num">03</span><span class="antetitulo">Player ranking</span></p>
+      <h2 id="rankings-t">Six rankings, not one</h2>
+      <p class="entradilla">{{jugadores_ranking}} players ordered inside their position. 50 is the average player of the position and the best outfield rating is {{mejor_nota_de_campo}}. Read the place and the margin, not the decimal.</p>
+    </header>
+
+    <div class="pestanas pestanas-mayores aparece" role="tablist" id="vistas" aria-label="Views of the ranking">
+      <button type="button" role="tab" data-vista="puestos" aria-selected="true">By position</button>
+      <button type="button" role="tab" data-vista="equipos" aria-selected="false">By team</button>
+      <button type="button" role="tab" data-vista="infravalorados" aria-selected="false">Undervalued<span class="cuenta">{{infravalorados}}</span></button>
+      <button type="button" role="tab" data-vista="fuera" aria-selected="false">Not ranked<span class="cuenta">{{web_sin_ranking}}</span></button>
+    </div>
+
+    <!-- por puesto -->
+    <div class="vista" id="vista-puestos" role="tabpanel">
+      <div class="pestanas aparece" id="puestos" aria-label="Position" style="margin-top:26px"></div>
+      <div id="podio-caja" style="margin-top:26px"></div>
+      <p class="aviso-caja" id="margen-nota" style="margin-top:22px"></p>
+      <div class="filtros" style="margin:30px 0 14px">
+        <label class="campo"><span>Search a player</span><input type="search" id="buscar" placeholder="Name" autocomplete="off"></label>
+        <label class="campo"><span>National team</span><select id="equipo"></select></label>
+        <div class="campo"><span>Show</span><div class="troceado" id="tope" role="group" aria-label="Number of players shown">
+          <button type="button" data-tope="10" aria-pressed="false">Top 10</button>
+          <button type="button" data-tope="20" aria-pressed="true">Top 20</button>
+          <button type="button" data-tope="0" aria-pressed="false">All</button>
+        </div></div>
+      </div>
+      <div class="tabla-caja"><table class="tabla" id="tabla-ranking"><thead></thead><tbody></tbody></table></div>
+      <div class="tabla-pie">
+        <p class="nota-pie" id="tabla-cuenta"></p>
+        <p class="nota-pie">Select a row to open the player's profile. Column headers sort the table. Play is the play rating (90% of the rating), Part. is participation (10%), Min the minutes played, and the last columns are his block ratings. <span class="tercio">Top third</span> of the position; the percentage beside it is the share of the {{web_replicas}} simulations in which the player is in that top third. Each simulation recalculates the ranking with every player's matches drawn again at random from the ones he played, so some count twice and others drop out. Near 100% the label is firm; near 50% it could as easily have gone the other way. Goalkeepers carry no label.</p>
+      </div>
+    </div>
+
+    <!-- por seleccion -->
+    <div class="vista" id="vista-equipos" role="tabpanel" hidden>
+      <p class="prosa-menor" style="margin:26px 0 18px">Each team's ranked players and where they sit inside their position. How many a team has depends on how far it went: in the eight teams eliminated in the group stage only those who played every minute reach the {{web_minutos_minimos}} minutes.</p>
+      <div class="equipos-rejilla" id="equipos-rejilla"></div>
+      <div id="equipo-detalle" style="margin-top:30px"></div>
+    </div>
+
+    <!-- infravalorados -->
+    <div class="vista" id="vista-infravalorados" role="tabpanel" hidden>
+      <div class="dos" style="margin-top:26px">
+        <div class="prosa-menor">
+          <p>"Undervalued" is used as in recruitment analytics: a player whose market value is below what a model estimates. It does not claim the market was wrong. The only economic data are Transfermarkt market values, which are that community's estimates: there are no transfer fees, salaries or contracts.</p>
+          <p>Each player's value before the tournament is compared with his expected value: what an outfield player of his age, position and league was worth then. The league enters in two ways, each of the five big leagues on its own (the model explains {{valor_explicado_separadas}} of the differences in value) and the five grouped as one level ({{valor_explicado_agrupadas}}), and a player has to be cheap under both. With the five grouped, a Bundesliga or Serie A player can look cheap only because he is compared with Premier League players.</p>
+        </div>
+        <div>
+          <h3 class="titulillo" style="margin-bottom:14px">Why the list is short</h3>
+          <div class="embudo">
+            <div><b>{{pueden_entrar}}</b><span>ranked outfield players under 30 with a recent valuation</span></div>
+            <div><b>{{baratos}}</b><span>were worth two thirds or less of their expected value, both ways</span></div>
+            <div><b>{{infravalorados}}</b><span><i></i>of those finished in the top third of their position</span></div>
+          </div>
+          <p class="nota-pie" style="margin-top:14px">The typical ranked player, a starter for his national team, was worth {{veces_lo_esperado_mediana}} times his expected value (the median). And being cheap went with a weaker tournament: {{baratos_arriba}} of the cheap ones finished in a top third, against {{no_baratos_arriba}} of the rest. With {{baratos}} players this only describes.</p>
+        </div>
+      </div>
+      <div class="fichas-valor" id="infravalorados-caja" style="margin-top:30px"></div>
+      <h3 class="titulillo" style="margin:34px 0 14px">Cheap under only one way of grouping leagues</h3>
+      <div class="fichas-valor" id="dependen-caja"></div>
+      <div class="dos-iguales" style="margin-top:40px">
+        <figure class="figura" id="fig-valor">
+          <figcaption><h4>Who was worth less than his profile suggested?</h4><p>Value before the tournament against expected value, for the ranked outfield players under 30 with a recent valuation. Both axes in millions of euros, on a logarithmic scale: each step multiplies the value. Below the dashed line a player is worth two thirds or less of his expected value with the leagues apart.</p></figcaption>
+          <div class="lienzo"></div>
+          <div class="leyenda" id="fig-valor-leyenda"></div>
+        </figure>
+        <div>
+          <h3 class="titulillo" style="margin-bottom:12px">What happened to their value afterwards</h3>
+          <div class="tabla-caja"><table class="tabla" id="tabla-seguimiento"><thead></thead><tbody></tbody></table></div>
+          <p class="nota-pie" style="margin-top:12px">A description, not proof. Players who were cheap for their profile tend to go up anyway ({{baratos_que_subieron}} of the {{baratos}} did, against {{no_baratos_que_subieron}} of the other {{no_baratos}}), the market watched the same tournament, and three players are a list of cases. None of the three is firmly in the top third: in the simulations, which draw each player's matches again at random, they are in it this often: {{infravalorados_sigue_arriba}}.</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- fuera del ranking -->
+    <div class="vista" id="vista-fuera" role="tabpanel" hidden>
+      <p class="prosa-menor" style="margin:26px 0 18px">Everyone who took the field and is not ranked, with the reason. {{fuera_por_repartir_puestos}} had the minutes but split them between positions.</p>
+      <div class="filtros" style="margin-bottom:14px">
+        <label class="campo"><span>Search a player</span><input type="search" id="buscar-fuera" placeholder="Name" autocomplete="off"></label>
+        <label class="campo"><span>National team</span><select id="equipo-fuera"></select></label>
+      </div>
+      <div class="tabla-caja"><table class="tabla" id="tabla-fuera"><thead></thead><tbody></tbody></table></div>
+      <p class="nota-pie" id="fuera-cuenta" style="margin-top:12px"></p>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================ 04 BEST XI -->
+<section class="seccion" id="xi" aria-labelledby="xi-t">
+  <div class="contenedor">
+    <header class="seccion-cab aparece">
+      <p class="rotulo"><span class="num">04</span><span class="antetitulo">An XI by slot</span></p>
+      <h2 id="xi-t">An XI from the ranking</h2>
+      <p class="entradilla">With no overall table, an XI cannot be the eleven best players. It is built slot by slot: each place on the pitch goes to the highest-rated ranked player of that position who played on that side.</p>
+    </header>
+
+    <div class="once">
+      <div class="aparece">
+        <div id="formaciones" style="margin-bottom:14px"></div>
+        <div class="campo-caja" id="campo">
+          <svg viewBox="0 0 68 100" preserveAspectRatio="none" aria-hidden="true">
+            <g fill="#1b4a31"><rect x="0" y="0" width="68" height="10"/><rect x="0" y="20" width="68" height="10"/><rect x="0" y="40" width="68" height="10"/><rect x="0" y="60" width="68" height="10"/><rect x="0" y="80" width="68" height="10"/></g>
+            <g fill="none" stroke="#f4f6f3" stroke-opacity=".72" stroke-width=".28" vector-effect="non-scaling-stroke">
+              <rect x="2" y="2" width="64" height="96"/>
+              <path d="M2 50h64"/><circle cx="34" cy="50" r="8.7"/>
+              <rect x="14.8" y="2" width="38.4" height="15.7"/><rect x="24.8" y="2" width="18.4" height="5.2"/>
+              <rect x="14.8" y="82.3" width="38.4" height="15.7"/><rect x="24.8" y="92.8" width="18.4" height="5.2"/>
+              <path d="M27 17.7a8.7 8.7 0 0 0 14 0M27 82.3a8.7 8.7 0 0 1 14 0"/>
+              <path d="M2 3.5a1.5 1.5 0 0 0 1.5-1.5M64.500 2a1.5 1.5 0 0 0 1.5 1.5M2 96.500a1.5 1.5 0 0 1 1.5 1.5M64.500 98a1.5 1.5 0 0 1 1.5-1.5"/>
+            </g>
+            <g fill="#f4f6f3" fill-opacity=".72"><circle cx="34" cy="50" r=".5"/><circle cx="34" cy="12.4" r=".4"/><circle cx="34" cy="87.600" r=".4"/></g>
+          </svg>
+          <div id="piezas"></div>
+        </div>
+        <p class="nota-pie" style="margin-top:10px">The team attacks upwards. Hover or focus a player for his figures; select him to open his profile.</p>
+      </div>
+
+      <div class="once-lado">
+        <div class="aparece">
+          <h3 class="titular">The rule</h3>
+          <div class="prosa-menor" style="margin-top:12px">
+            <p>A formation is a list of slots, each for one of the six positions and one side of the pitch. A slot goes to the highest-rated ranked player of that position who played mostly on that side. The side comes from the position StatsBomb records for most of his minutes; a player recorded in the centre can go on either side when the line has no central slot. Nobody changes position or side, so a player can be left out although he is among the first of his position. One slot is set by hand: {{web_once_a_mano}}. Keeping each player on his side is a convention of this XI: the rating does not tell sides apart.</p>
+            <p>The slot is not the role he had. His rating compares him with every ranked player of his position, whatever their role, so a midfielder who played on one side of a midfield three can fill a place in a midfield of two. Placed in a slot whose role they did not have in the tournament: {{web_once_otro_papel}}.</p>
+            <p>One formation is shown, {{web_formaciones}}, the closest to how the ranked players played: {{web_centrales_de_cuatro}} of the {{jugadores_central}} centre backs in a back four, {{web_laterales_no_carrileros}} of the {{jugadores_lateral}} full backs not as wing backs, {{web_doble_pivote}} of the {{jugadores_centrocampista}} midfielders in a double pivot (two holding midfielders side by side) and {{web_punta_unico}} of the {{jugadores_delantero}} strikers alone up front. Every slot has at least {{web_once_candidatos_min}} players to choose from; a 4-3-3 would have to choose its single holding midfielder among only {{web_candidatos_pivote}}. A back three is not shown either: {{web_centrales_de_tres}} of the centre backs and {{web_carrileros}} of the full backs played in one.</p>
+          </div>
+          <p class="aviso-caja" id="once-fuera" style="margin-top:16px"></p>
+        </div>
+        <div class="aparece">
+          <h3 class="titulillo" style="margin-bottom:10px">Slot by slot, with the next in line</h3>
+          <ol class="once-lista" id="once-lista"></ol>
+          <p class="nota-pie" style="margin-top:12px">The XI inherits every limit of the ranking. In {{web_once_dentro_del_margen}} of the {{web_huecos}} slots the chosen player is ahead of the next in line by less than the margin of his position, and {{web_once_casi_empates}} are decided by less than 0.2 points. The order of the goalkeepers cannot be told apart from chance.</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="bloque">
+      <div class="dos">
+        <div class="aparece">
+          <h3 class="titular">Set against the six published teams of the tournament</h3>
+          <div class="prosa-menor" style="margin-top:12px">
+            <p>UEFA's team, chosen by its technical observers, and those of Opta, WhoScored, FotMob, Flashscore and Sofascore name {{onces_jugadores}} players for 66 places. {{onces_de_campo}} are outfield players, and {{onces_tercio_superior}} of those are in the top third of their position here.</p>
+            <p>That says less than it seems. Ordering players only by minutes played puts {{onces_por_minutos}} of them in a top third, and by matches played {{onces_por_partidos}}; picking at random would give {{onces_al_azar}}. Those teams mostly name players who went far, none explains its formula, and they hardly agree with each other on centre backs or on the striker.</p>
+          </div>
+          <figure class="figura" id="fig-onces" style="margin-top:22px">
+            <figcaption><h4>What does agreeing with the teams of the tournament prove?</h4><p>Of the {{onces_de_campo}} outfield players named in any of the six teams, how many fall in the top third of their position under each ordering.</p></figcaption>
+            <div class="lienzo"></div>
+          </figure>
+        </div>
+        <div class="aparece">
+          <div class="tabla-caja"><table class="tabla matriz" id="tabla-onces"><thead></thead><tbody></tbody></table></div>
+          <p class="nota-pie" style="margin-top:12px">Each player is looked at in the position the project rates him in, which is not always the one in the published team. Sources are linked from the column headers. The goalkeeper named in {{mamardashvili_onces}} of the six, Giorgi Mamardashvili, is {{mamardashvili_puesto}} of {{jugadores_portero}} here: he faced the most shots on target ({{mamardashvili_tiros}}) and is {{mamardashvili_evitados_puesto}} in total goals prevented, but goalkeepers are rated per shot.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================ 05 PLAYERS -->
+<section class="seccion" id="players" aria-labelledby="players-t">
+  <div class="contenedor">
+    <header class="seccion-cab aparece">
+      <p class="rotulo"><span class="num">05</span><span class="antetitulo">Player profiles</span></p>
+      <h2 id="players-t">Profiles and comparisons</h2>
+      <p class="entradilla">Every ranked player has a profile with the figures behind his rating. Compare up to three players of the same position, statistic by statistic.</p>
+    </header>
+
+    <div class="filtros aparece" style="margin-bottom:22px">
+      <label class="campo"><span>Open a profile</span><input type="search" id="abrir-ficha" list="lista-jugadores" placeholder="Type a name" autocomplete="off"></label>
+      <datalist id="lista-jugadores"></datalist>
+      <label class="campo"><span>Compare in position</span><select id="comparar-puesto"></select></label>
+      <label class="campo"><span>Player A</span><select id="comparar-0"></select></label>
+      <label class="campo"><span>Player B</span><select id="comparar-1"></select></label>
+      <label class="campo"><span>Player C</span><select id="comparar-2"></select></label>
+    </div>
+
+    <div class="dos-iguales">
+      <figure class="figura aparece pegado" id="fig-radar">
+        <figcaption><h3>How do their profiles differ?</h3><p>Percentile of each statistic of the position's template among its ranked players; 100 is always best. The ring marks the 50th percentile. A rate on fewer than {{intentos_minimos}} attempts does not count for the rating: it is drawn as a hollow point on a dotted line, at the percentile it would have.</p></figcaption>
+        <div class="leyenda" id="radar-leyenda"></div>
+        <div class="lienzo"></div>
+      </figure>
+      <div class="aparece">
+        <div id="comparar-cabecera"></div>
+        <div class="tabla-caja comparar-caja" style="margin-top:16px"><table class="tabla" id="tabla-comparar"><thead></thead><tbody></tbody></table></div>
+        <p class="nota-pie" style="margin-top:12px">Values per 90 minutes or as rates, with the percentile in the position beside each; n/c is a rate on fewer than {{intentos_minimos}} attempts, which does not count. Players of different positions are not compared: their templates and their ratings are not the same thing.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================ 06 DATA ANALYSIS -->
+<section class="seccion" id="analysis" aria-labelledby="analysis-t">
+  <div class="contenedor">
+    <header class="seccion-cab aparece">
+      <p class="rotulo"><span class="num">06</span><span class="antetitulo">Data visualisation</span></p>
+      <h2 id="analysis-t">Reading the results</h2>
+      <p class="entradilla">Each chart answers one question about the ranking: how far apart the players are, what decides the order, how much chance is in it, and how it relates to the teams.</p>
+    </header>
+
+    <figure class="figura aparece" id="fig-tiras">
+      <figcaption><h3>How far apart are the players of a position?</h3><p>Every ranked player by rating, one row per position. Filled marks are in the top third of their position. The bracket under each row is how far a typical rating moves across the {{web_replicas}} simulations, in which each player's matches are drawn again at random: two players closer than that cannot be told apart.</p></figcaption>
+      <div class="lienzo"></div>
+      <p class="nota-pie">The margin says how much ratings move in general; it is not a range around each player's own rating. On a 0 to 100 scale the best can only move down and the worst only up. Goalkeepers carry no top-third label.</p>
+    </figure>
+
+    <figure class="figura aparece bloque" id="fig-barras">
+      <figcaption><h3>Who leads each position, and by how much?</h3><p id="barras-sub">Rating of the first fifteen of the position. Highlighted bars are in the top third.</p></figcaption>
+      <div class="filtros" style="margin:6px 0 14px">
+        <label class="campo"><span>Position</span><select id="barras-puesto"></select></label>
+      </div>
+      <div class="lienzo"></div>
+      <p class="nota-pie" id="barras-nota"></p>
+    </figure>
+
+    <div class="dos-iguales bloque">
+      <figure class="figura aparece" id="fig-pesos">
+        <figcaption><h3>Does each block decide what its weight says?</h3><p>Declared weight of each block against the share of the differences between players that it actually explains.</p></figcaption>
+        <div class="leyenda"><span><i class="clave-punto hueco"></i>Declared weight</span><span><i class="clave-punto"></i>Share explained</span></div>
+        <div class="lienzo"></div>
+        <p class="nota-pie">For {{puestos_con_pesos_cumplidos_nombres}} the two are within ten points in every block. Among strikers, finishing explains {{efectiva_delantero_finalizacion}} with a weight of {{declarada_delantero_finalizacion}}: a block that weighs more than half always explains more than its weight, and {{declarada_delantero_finalizacion}} would already give {{independiente_delantero_finalizacion}} even if it had nothing to do with the other blocks. Among midfielders, creation and arrival (weight {{declarada_centrocampista_creacion}}) explains only {{efectiva_centrocampista_creacion}}: midfielders who create and get into the box tend to win the ball less, so the two blocks cancel each other out and the order hardly looks at goals, xG or xA. A share below zero means the block goes against the rest of the rating; in the text it counts as explaining nothing.</p>
+      </figure>
+      <div>
+        <figure class="figura aparece" id="fig-estabilidad">
+          <figcaption><h3>How often does the order hold when the matches change?</h3><p>Share of the {{web_replicas}} simulations in which the first of each position stays first, and in which a top-three player stays in the top three. Each simulation recalculates the ranking with every player's matches drawn again at random from the ones he played.</p></figcaption>
+          <div class="leyenda"><span><i class="clave-barra s1"></i>The first stays first</span><span><i class="clave-barra s2"></i>A top-three player stays in the top three</span></div>
+          <div class="lienzo"></div>
+          <p class="nota-pie">Among full backs the first two are tied: in the simulations Theo Hernández is first in {{lateral_2_veces_primero}} and Nuno Mendes in {{primero_se_mantiene_lateral}}.</p>
+        </figure>
+        <figure class="figura aparece" id="fig-porteros" style="margin-top:44px">
+          <figcaption><h3>Did any goalkeeper prevent more goals than chance allows?</h3><p>Goals prevented by each ranked goalkeeper. Each line runs two margins to each side: the margin is how much the goals conceded on his shots vary by chance alone. Ordered by place in the ranking.</p></figcaption>
+          <div class="lienzo"></div>
+          <p class="nota-pie">None prevented more than twice his margin; the most is {{porteros_max_veces_margen_nombre}}, {{porteros_max_veces_margen}} times. Zero is what the model expects of those shots, not the average of these goalkeepers, who prevented {{porteros_evitados_de_media}} goals each on average. If they were all equally good, luck alone would make them differ more than they actually do: the variance of their goals prevented per shot is {{porteros_varianza_observada}}, against {{porteros_varianza_por_azar}} from luck alone.</p>
+        </figure>
+      </div>
+    </div>
+
+    <figure class="figura aparece bloque" id="fig-dispersion">
+      <figcaption><h3 id="dispersion-titulo">How do two statistics relate inside a position?</h3><p id="dispersion-sub">Each mark is a ranked player. Scroll or pinch to zoom, drag to move.</p></figcaption>
+      <div class="filtros" style="margin:6px 0 14px">
+        <label class="campo"><span>Question</span><select id="dispersion-pregunta"></select></label>
+        <label class="campo"><span>Position</span><select id="dispersion-puesto"></select></label>
+        <label class="campo"><span>Horizontal</span><select id="dispersion-x"></select></label>
+        <label class="campo"><span>Vertical</span><select id="dispersion-y"></select></label>
+        <button type="button" class="boton boton-linea boton-menor" id="dispersion-volver">Reset zoom</button>
+      </div>
+      <div class="lienzo"></div>
+      <p class="nota-pie" id="dispersion-nota"></p>
+    </figure>
+
+    <figure class="figura aparece bloque" id="fig-equipos">
+      <figcaption><h3>Where do each team's players sit inside their positions?</h3><p>Each mark is a ranked player, placed by the share of the players of his position his rating beats. Filled marks are in the top third. Teams ordered by the round they reached.</p></figcaption>
+      <div class="lienzo"></div>
+      <p class="nota-pie">This is not a ranking of teams. How many players a team has here depends on how far it went ({{web_min_por_equipo}} to {{web_max_por_equipo}} ranked), and goalkeepers carry no label. The rating does not separate the player from his team: for outfield players the play rating correlates between {{posesion_correlacion_min}} and {{posesion_correlacion_max}} with his team's possession, depending on the position, and participation is mostly how far the team went.</p>
+    </figure>
+
+    <figure class="figura aparece bloque" id="fig-distribucion">
+      <figcaption><h3>How are ratings spread in each position?</h3><p>Number of ranked players in each ten-point band of the rating. The line marks the median of the position; the best and the worst are named.</p></figcaption>
+      <div class="lienzo"></div>
+      <p class="nota-pie">There is no fixed scale of good and excellent: each position spreads differently.</p>
+    </figure>
+  </div>
+</section>
+
+<!-- ============================================================ 07 DECISIONS -->
+<section class="seccion" id="decisions" aria-labelledby="decisions-t">
+  <div class="contenedor">
+    <header class="seccion-cab aparece">
+      <p class="rotulo"><span class="num">07</span><span class="antetitulo">Decisions &amp; challenges</span></p>
+      <h2 id="decisions-t">Decisions, and what went wrong first</h2>
+      <p class="entradilla">Every decision is recorded with its reason and with what a review said about it. Several first choices were dropped. The codes are those of the decision log in the repository.</p>
+    </header>
+
+    <div class="dos">
+      <div class="aparece pegado">
+        <h3 class="titular">Methodological decisions</h3>
+        <div class="prosa-menor" style="margin-top:12px">
+          <p>Each decision went through an internal review before it was applied. It is not an external audit, and its objections were not always followed.</p>
+        </div>
+      </div>
+      <div class="decisiones aparece">
+        <details>
+          <summary><span class="cod">D17</span><h4>Weights are declared, not learned</h4><span class="mas"></span></summary>
+          <div class="dentro">
+            <div><h5>Decision</h5><p>Weights chosen and stated openly for each position: blocks of statistics, each with a weight, and equal weights inside a block.</p></div>
+            <div><h5>Why</h5><p>No provider publishes its weights. How much a statistic goes with winning is dominated by possession and by the level of the team, so weights learned from results reward playing for a dominant side.</p></div>
+            <div><h5>Alternatives considered</h5><p>Weights learned from how much each statistic goes with winning, times how reliable it is: tried and dropped. Because chosen weights are debatable, the ranking also gives each player's place with every block weighing the same and with every statistic weighing the same.</p></div>
+          </div>
+        </details>
+        <details>
+          <summary><span class="cod">D22</span><h4>One ranking per position, no overall table</h4><span class="mas"></span></summary>
+          <div class="dentro">
+            <div><h5>Decision</h5><p>The ranking is presented position by position.</p></div>
+            <div><h5>Why</h5><p>Each position is measured on different statistics and its ratings are percentiles among its own players. A single list would compare numbers that do not mean the same thing.</p></div>
+            <div><h5>Consequence</h5><p>No table or chart on this page puts players of different positions in one order of ratings. Where positions meet, as in the views by team, players are listed by the share of their own position they beat, which orders the list without making positions comparable.</p></div>
+          </div>
+        </details>
+        <details>
+          <summary><span class="cod">D20 · D18</span><h4>The rating describes the tournament; it is not pulled towards the average</h4><span class="mas"></span></summary>
+          <div class="dentro">
+            <div><h5>Decision</h5><p>The project evaluates what each player did in this competition, not how good he is.</p></div>
+            <div><h5>Alternative built and dropped</h5><p>An index that pulled each rating towards the average according to how little the player had played was programmed three times, the last one calibrated on league seasons of other players. The review found it well calibrated, and it was removed anyway: it answered a different question, how much of the rating would hold with more matches.</p></div>
+            <div><h5>Consequence</h5><p>A player with three very good matches can rate above one who held a slightly lower level for seven. What is published instead is how much ratings move in the simulations, when each player's matches are drawn again at random.</p></div>
+          </div>
+        </details>
+        <details>
+          <summary><span class="cod">D28</span><h4>Going far counts: 10 % of the rating is participation</h4><span class="mas"></span></summary>
+          <div class="dentro">
+            <div><h5>Decision</h5><p>Rating = 0.90 × play rating + 0.10 × participation, the percentile of the matches played counting the share of each one on the pitch.</p></div>
+            <div><h5>Why</h5><p>The criterion is to reward both how a player performed and how far he went. The review did not accept that playing more means playing better, and that point was conceded: the reward is justified by how hard it is to go far, as a criterion of the project.</p></div>
+            <div><h5>Alternatives considered</h5><p>Weights of 5, 15 and 20 %. The review found at the time that 10 % was the largest weight with which participation only reorders players whose play cannot be told apart. Counting totals instead of per-90 values, or raising the minutes threshold, were discarded.</p></div>
+            <div><h5>Consequence</h5><p>Measured by how much of the differences in rating it explains, participation weighs between {{participacion_parte_min}} and {{participacion_parte_max}}. It moves a player {{participacion_cambio_medio}} places on average and {{participacion_cambio_max}} at most, and in {{participacion_primeros_distintos}} positions the first on rating is not the first on play alone.</p></div>
+          </div>
+        </details>
+        <details>
+          <summary><span class="cod">D15</span><h4>Goalkeepers are ranked, and the weakness of their order is declared</h4><span class="mas"></span></summary>
+          <div class="dentro">
+            <div><h5>Decision</h5><p>Goalkeepers are ordered by their rating like every other position.</p></div>
+            <div><h5>What the review said</h5><p>That no order between goalkeepers holds, and that bands should be published instead of places. The order was kept: the project describes who did better in these matches, not who is the better goalkeeper.</p></div>
+            <div><h5>Consequence</h5><p>Next to each goalkeeper go the shots he faced, the goals he prevented and their margin. One goal more costs the median goalkeeper {{porteros_un_gol_mas_mediana}} places and one fewer gains him {{porteros_un_gol_menos_mediana}}. No top-third label is given to goalkeepers.</p></div>
+          </div>
+        </details>
+        <details>
+          <summary><span class="cod">D32</span><h4>One label only: top third of the position</h4><span class="mas"></span></summary>
+          <div class="dentro">
+            <div><h5>Decision</h5><p>The only label is the top third of the position, with the share of simulations in which the player is in it.</p></div>
+            <div><h5>Alternatives considered</h5><p>Fixed thresholds ("60 notable, 70 exceptional") and a top tenth. Fixed thresholds mean different things in each position; the top tenth does not hold up in the simulations.</p></div>
+            <div><h5>Consequence</h5><p>Of the {{en_el_tercio_superior}} players in a top third, {{tercio_superior_poco_firmes}} are in it in fewer than half of the simulations, and {{fuera_del_tercio_que_lo_alcanzan}} who are just outside reach it in more than half. The label draws a line through players who cannot be told apart.</p></div>
+          </div>
+        </details>
+        <details>
+          <summary><span class="cod">D33 · D34 · D35</span><h4>An XI built slot by slot, added for this page</h4><span class="mas"></span></summary>
+          <div class="dentro">
+            <div><h5>Decision</h5><p>Each slot of one formation goes to the highest-rated ranked player of that position who played mostly on that side. It is the ranking placed on a pitch, not a best XI.</p></div>
+            <div><h5>Why</h5><p>A team on a pitch is the clearest way to show the ranking, but with no overall table there cannot be "the eleven best". A slot rule moves nobody to another position or to the opposite side. One exception is set by hand: {{web_once_a_mano}}.</p></div>
+            <div><h5>Alternatives considered</h5><p>The best of each position whatever side they played on, which puts two left backs in one team. The exact position StatsBomb records, tried first: it left out the best midfielder of the ranking for having played as an interior, a distinction his own rating does not make. A 4-3-3, built and then dropped.</p></div>
+            <div><h5>What the review said</h5><p>Of the first rule: defensible as the ranking placed on a pitch. It asked to drop the second formation, not to call it a best XI, and to state how few slots are decided by more than the margin of their position. Of the second rule: better, because it agrees with a rating that compares every player of the position; it asked to say that keeping each player on his side is a convention of the XI.</p></div>
+            <div><h5>Consequence</h5><p>{{web_once_fuera}} rate above a player who is in the XI and are left out because they played in another slot.</p></div>
+          </div>
+        </details>
+      </div>
+    </div>
+
+    <div class="bloque dos">
+      <div class="aparece pegado">
+        <h3 class="titular">Problems found and how they were solved</h3>
+        <div class="prosa-menor" style="margin-top:12px">
+          <p>Each entry says what happened, why it was a problem, what was decided, how it was solved and what it changed. Figures quoted as "at the time" belong to the version in which the problem was found.</p>
+        </div>
+      </div>
+      <div class="decisiones aparece">
+        <details>
+          <summary><span class="cod">D09</span><h4>A player's position was decided one way and his statistics added up another</h4><span class="mas"></span></summary>
+          <div class="dentro">
+            <div><h5>What happened</h5><p>The main position was chosen by minutes, but statistics were added by the position of the day. Daniel Olmo's matches against Georgia and Germany counted whole as a midfielder's.</p></div>
+            <div><h5>Why it was a problem</h5><p>At the time he came out 17th of 30 in his position: most of his minutes were as an attacking midfielder and were being measured with half his output elsewhere.</p></div>
+            <div><h5>Decision</h5><p>Follow the review: count each action in the position occupied at that moment and require {{web_minutos_en_el_puesto}} minutes in the position.</p></div>
+            <div><h5>How it was solved</h5><p>Time by position is rebuilt from the start of each spell; every statistic is keyed by position; what a player did elsewhere from 90 minutes is listed apart.</p></div>
+            <div><h5>Consequence</h5><p>Olmo is among the first of his position. {{fuera_por_repartir_puestos}} players with enough minutes are left out for splitting them between positions, and {{repartidos}} ranked players are flagged for spending less than 60 % of their time in their main one.</p></div>
+          </div>
+        </details>
+        <details>
+          <summary><span class="cod">D10</span><h4>Penalties rewarded being the designated taker</h4><span class="mas"></span></summary>
+          <div class="dentro">
+            <div><h5>What happened</h5><p>Counting a penalty goal whole put a striker first with no goal from open play, and a missed penalty cost nothing.</p></div>
+            <div><h5>Why it was a problem</h5><p>A penalty is scored about four times in five whoever takes it. With one to five kicks nobody can be called a specialist.</p></div>
+            <div><h5>Decision</h5><p>Penalties had to count, because they decide knockout matches; the review proposed counting the goal minus what was expected.</p></div>
+            <div><h5>How it was solved</h5><p>Net goals: open-play goals plus penalties scored minus the xG of the penalties taken. Penalties on target go into the goalkeeper's goals prevented. Shoot-outs are left out.</p></div>
+            <div><h5>Consequence</h5><p>Scoring a penalty adds 0.22 goals and missing one takes 0.78 away. The same striker is still first, no longer through the penalties: finishing is mostly chances and touches in the box.</p></div>
+          </div>
+        </details>
+        <details>
+          <summary><span class="cod">D12</span><h4>Home-made versions of provider statistics were wrong</h4><span class="mas"></span></summary>
+          <div class="dentro">
+            <div><h5>What happened</h5><p>Interceptions missed those StatsBomb records as a pass of type interception (347 of 1,156 in the tournament). Build-up xG, which should leave out the shot and the pass before it, was almost the xG of every attack the player took part in. Touches in the box counted receptions. Distances treated StatsBomb's units as yards.</p></div>
+            <div><h5>Why it was a problem</h5><p>The templates name statistics as the providers define them; a different count under the same name is a different statistic.</p></div>
+            <div><h5>How it was solved</h5><p>Interceptions include both kinds. Build-up leaves out the whole involvement that ends in the shot or in the assist. Touches in the box are counted once per involvement. Distances are measured on a 105 × 68 m pitch.</p></div>
+            <div><h5>Consequence</h5><p>Build-up xG went from 95.5 % to 76 % of the xG of the attacks each player took part in. The definitions are now tested on small made-up matches.</p></div>
+          </div>
+        </details>
+        <details>
+          <summary><span class="cod">D14</span><h4>The published possession adjustment overcorrected</h4><span class="mas"></span></summary>
+          <div class="dentro">
+            <div><h5>What happened</h5><p>The sigmoid StatsBomb published in 2014, and a proportional adjustment, turned the defenders of dominant teams into the best defenders.</p></div>
+            <div><h5>Why it was a problem</h5><p>A team without the ball defends more, but not in proportion: clearances grow with about the square root of the opponent's possession, tackles less, and pressure regains not at all.</p></div>
+            <div><h5>How it was solved</h5><p>A power of the opponent's possession with the exponent the data show for each action, estimated by comparing each player with himself across the wider sample.</p></div>
+            <div><h5>Consequence</h5><p>Inside the same player, the correlation of pressures with his team's possession goes from {{presiones_sin_ajustar}} to {{presiones_ajustadas}} for attacking midfielders and wingers. The volume of play with the ball is not adjusted in the rating; the place each player would have at equal possession is published beside it.</p></div>
+          </div>
+        </details>
+        <details>
+          <summary><span class="cod">D02</span><h4>The competitions of the wider sample were not collected the same way</h4><span class="mas"></span></summary>
+          <div class="dentro">
+            <div><h5>What happened</h5><p>The review found 2.2 times as many interceptions per match in La Liga 2015/16 as at Euro 2024, and a fifth of the goalkeeper sweeping actions in the 2018 World Cup.</p></div>
+            <div><h5>Why it was a problem</h5><p>Percentiles computed across competitions would have measured how each one was annotated.</p></div>
+            <div><h5>How it was solved</h5><p>The percentiles of the rating use Euro 2024 alone. Whatever is measured on the wider sample is measured inside each player or inside each competition. The 2018 World Cup does not train the shot model.</p></div>
+            <div><h5>Consequence</h5><p>The wider sample is used for two rules only: the possession exponents and the danger of a shot on target.</p></div>
+          </div>
+        </details>
+        <details>
+          <summary><span class="cod">D15</span><h4>Most goalkeeper statistics measured the team</h4><span class="mas"></span></summary>
+          <div class="dentro">
+            <div><h5>What happened</h5><p>Five of the six statistics first used for command of the box and passing reflected how much the team was attacked or how it played out. And with pre-shot xG almost every goalkeeper comes out negative.</p></div>
+            <div><h5>How it was solved</h5><p>Goals prevented per shot on target with the project's post-shot model; the share of high balls into the box that he claims; sweeping actions; and passes completed above what their difficulty predicts.</p></div>
+            <div><h5>Consequence</h5><p>Shot stopping rests on the {{porteros_tiros_min}} to {{porteros_tiros_max}} shots on target each goalkeeper faced. {{porteros_ejemplo_nombre}}, {{porteros_ejemplo_puesto}} with {{porteros_ejemplo_tiros}} shots faced, would be anywhere from {{porteros_ejemplo_mejor}} to {{porteros_ejemplo_peor}} with one goal fewer or one more.</p></div>
+          </div>
+        </details>
+        <details>
+          <summary><span class="cod">D31 · D32</span><h4>The declared weights were not the real ones</h4><span class="mas"></span></summary>
+          <div class="dentro">
+            <div><h5>What happened</h5><p>A full review of the project found that a block of five loosely related statistics varied far less than one of two, and ended up counting about half of what was declared.</p></div>
+            <div><h5>Decision</h5><p>Give every block the same spread before applying the weights. The weights are not recalibrated so that each block explains exactly its weight: in a weighted sum, a block of 60 % always explains more than 60 % of the differences.</p></div>
+            <div><h5>How it was solved</h5><p>Each block became the percentile, among the players of the position, of the mean percentile of its statistics. The share each block really explains is published.</p></div>
+            <div><h5>Consequence</h5><p>The scale opened: the best outfield rating went from 76 to {{mejor_nota_de_campo}}. A side effect nobody sought: participation, which weighed 17 to 32 % in practice, now weighs {{participacion_parte_min}} to {{participacion_parte_max}}. In {{puestos_sin_pesos_cumplidos}} positions the blocks still do not decide what they declare, because one of them weighs more than half or because they run against each other, and that is stated.</p></div>
+          </div>
+        </details>
+        <details>
+          <summary><span class="cod">D28</span><h4>Participation rewarded extra time</h4><span class="mas"></span></summary>
+          <div class="dentro">
+            <div><h5>What happened</h5><p>Participation was first measured in minutes. The runners-up had played 30 minutes more than the champions, and one goalkeeper was first of his position because of his team's 30 minutes of extra time.</p></div>
+            <div><h5>How it was solved</h5><p>Equivalent matches: the sum, match by match, of the player's minutes over the length of that match. A full match counts as one whether it lasts 90 minutes or 120.</p></div>
+            <div><h5>Consequence</h5><p>The first goalkeeper changed. A group match counts the same as a final: what is counted is the number of matches, not their difficulty, and neither part of the rating knows the opponent.</p></div>
+          </div>
+        </details>
+        <details>
+          <summary><span class="cod">D32</span><h4>Rates with a handful of attempts decided places</h4><span class="mas"></span></summary>
+          <div class="dentro">
+            <div><h5>What happened</h5><p>A 4 out of 4 in aerial duels beat an 18 out of 20.</p></div>
+            <div><h5>Alternatives considered</h5><p>A neutral value below the minimum, or a minimum of ten attempts. With ten, tackles against times dribbled past would vanish for {{centrales_con_menos_de_10}} of the {{jugadores_central}} centre backs.</p></div>
+            <div><h5>How it was solved</h5><p>Below {{intentos_minimos}} attempts the rate does not count for that player and his block comes from the others.</p></div>
+            <div><h5>Consequence</h5><p>Theo Hernández's aerial duels ({{theo_aereos_ganados}} won of {{theo_aereos_disputados}}) no longer count for his rating, and he is tied with Nuno Mendes at {{lateral_1_nota}}; his radar still shows that rate, marked as outside the rating. What the minimum does not fix: with the attempts one tournament gives, these rates hardly tell one player from another beyond chance, and there is still a jump between four attempts, which do not count, and five, which do.</p></div>
+          </div>
+        </details>
+        <details>
+          <summary><span class="cod">D25</span><h4>Two data sources with no shared identifier</h4><span class="mas"></span></summary>
+          <div class="dentro">
+            <div><h5>What happened</h5><p>StatsBomb and Transfermarkt identify players differently. The league the source gives a club is the first division of its country even if that year it played in the second.</p></div>
+            <div><h5>How it was solved</h5><p>Players are matched by name and nationality, three of them by hand. The review validated the match by a route that does not depend on names: the substitutions, goals and cards of the {{partidos}} matches, with 431 players checked and no error. Leagues are corrected with the league matches of 2023/24, and a valuation is not carried for more than seven months.</p></div>
+            <div><h5>Consequence</h5><p>All but {{sin_cruzar}} of the {{jugadores_con_minutos}} players are matched.</p></div>
+          </div>
+        </details>
+        <details>
+          <summary><span class="cod">D26 · D32</span><h4>The list of undervalued players depended on how it was asked</h4><span class="mas"></span></summary>
+          <div class="dentro">
+            <div><h5>What happened</h5><p>The first list used a single cap of 15 million. That is little for a winger in a big league and a lot for a centre back in a small one, so it listed players who were worth more than normal for their profile.</p></div>
+            <div><h5>How it was solved</h5><p>An expected value by regression on age, position and league. Then a second problem: with the five big leagues grouped, a Bundesliga or Serie A player looks cheap only because he is compared with Premier League ones. A player now has to be cheap under both groupings.</p></div>
+            <div><h5>Consequence</h5><p>{{infravalorados}} players instead of six, and {{dependen}} listed apart. Two sentences that claimed too much were corrected after the last review: the cheap ones do not "almost always" go up, and nothing here shows the market is right.</p></div>
+          </div>
+        </details>
+        <details>
+          <summary><span class="cod">D32</span><h4>Figures in the documentation without code behind them</h4><span class="mas"></span></summary>
+          <div class="dentro">
+            <div><h5>What happened</h5><p>Several figures of the README had been typed by hand and no longer matched the tables after the method changed.</p></div>
+            <div><h5>How it was solved</h5><p>Every figure is computed by the code from the published tables; the README is generated from a template and a test fails if the published file is not the generated one. This page is built the same way.</p></div>
+            <div><h5>Consequence</h5><p>The last review recomputed the README's figures on its own and they all matched. Figures with no code to produce them were removed.</p></div>
+          </div>
+        </details>
+      </div>
+    </div>
+
+    <div class="bloque dos">
+      <div class="aparece">
+        <h3 class="titular">First choices that were dropped</h3>
+        <p class="prosa-menor" style="margin-top:12px">Some fell after a review. Others were dropped against what the review advised, or went further than it asked.</p>
+      </div>
+      <div class="aparece">
+        <h4 class="titulillo" style="margin-bottom:10px">After a review</h4>
+        <ul class="descartes">
+          <li>Weights learned from results.</li>
+          <li>The sigmoid possession adjustment.</li>
+          <li>Fixed thresholds for a good tournament.</li>
+          <li>A list of undervalued players that depended on how leagues were grouped.</li>
+        </ul>
+        <h4 class="titulillo" style="margin:26px 0 10px">Against the review, or beyond it</h4>
+        <ul class="descartes">
+          <li>An index that pulled each rating towards the average. The review found it well calibrated; it answered a different question.</li>
+          <li>A margin of error and labels for each player. The review asked to keep that information; one margin per position is published instead.</li>
+          <li>Labels instead of places for goalkeepers, which was the review's proposal. The order was kept, with its warning.</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================ 08 CONCLUSIONS -->
+<section class="seccion" id="conclusions" aria-labelledby="conclusions-t">
+  <div class="contenedor">
+    <header class="seccion-cab aparece">
+      <p class="rotulo"><span class="num">08</span><span class="antetitulo">Conclusions</span></p>
+      <h2 id="conclusions-t">What the ranking says, and what it cannot</h2>
+      <p class="entradilla">The names at the top are the least surprising part. The findings are about how much an order built on three to seven matches can carry.</p>
+    </header>
+
+    <div class="aparece" id="conclusiones-primeros"></div>
+
+    <ol class="hallazgos bloque aparece">
+      <li><div><h3>The order of one tournament is not firm</h3><p>Recalculate the ranking with each player's matches drawn again at random and, nine times in ten, a typical rating stays inside a band that reaches {{margen_nota_min}} to {{margen_nota_max}} points to either side, and a place {{margen_puesto_min}} to {{margen_puesto_max}} places. The first of a position stays first in between {{web_primero_min}} and {{web_primero_max}} of those simulations.</p></div></li>
+      <li><div><h3>A block's weight is not always what it decides</h3><p>In {{puestos_con_pesos_cumplidos}} positions the blocks explain about what they weigh. In the other {{puestos_sin_pesos_cumplidos}} they do not: a block that weighs more than half explains more than its weight, so a striker's order is mostly finishing ({{efectiva_delantero_finalizacion}}) and a goalkeeper's shot stopping ({{efectiva_portero_paradas}}). A midfielder's order hardly looks at goals: midfielders who create and get into the box tend to win the ball less, and the two blocks cancel each other out.</p></div></li>
+      <li><div><h3>Goalkeepers cannot be told apart</h3><p>Their differences in goals prevented per shot are smaller than chance alone would produce. The order describes who did better in these matches; it does not show who is the better goalkeeper.</p></div></li>
+      <li><div><h3>Going far weighs what was intended, no more</h3><p>Participation explains between {{participacion_parte_min}} and {{participacion_parte_max}} of the differences in rating and changes the first in {{participacion_primeros_distintos}} of the six positions.</p></div></li>
+      <li><div><h3>The rating follows the team</h3><p>For outfield players the play rating correlates between {{posesion_correlacion_min}} and {{posesion_correlacion_max}} with the team's possession. Counting play with the ball at equal possession moves a player {{posesion_cambio_medio}} places on average and {{posesion_cambio_max}} at most.</p></div></li>
+      <li><div><h3>Agreeing with the published teams is weak evidence</h3><p>{{onces_tercio_superior}} of their {{onces_de_campo}} outfield players are in a top third here, but minutes alone give {{onces_por_minutos}}. Those teams, like participation, reward going far.</p></div></li>
+      <li><div><h3>Role matters inside a position</h3><p>On play alone, wing backs rate {{carrilero_menos_que_lateral}} points below full backs and strikers in a front two {{dos_puntas_menos_que_punta}} below lone strikers. The front twos are those of two teams, so role and team cannot be told apart there.</p></div></li>
+      <li><div><h3>Cheap players who shone are rare</h3><p>Of the {{pueden_entrar}} ranked outfield players under 30 with a recent valuation, {{baratos}} were cheap for their profile and {{infravalorados}} of those finished in a top third. In this tournament, being cheap went with a weaker performance. With {{baratos}} players this only describes.</p></div></li>
+    </ol>
+
+    <div class="bloque dos-iguales">
+      <div class="aparece">
+        <h3 class="titular">Limits of the analysis</h3>
+        <dl class="hechos" style="margin-top:16px">
+          <div><dt>Player and team</dt><dd>It does not separate the player from his team, and it is not corrected for possession because part of having the ball is the player's doing.</dd></div>
+          <div><dt>The opponent</dt><dd>An action counts the same against any team, and participation counts matches, not how hard they were. Four third-placed teams went through, so reaching the round of 16 also depended on the group drawn.</dd></div>
+          <div><dt>Ability</dt><dd>It does not say how good a player is. It describes three to seven matches.</dd></div>
+          <div><dt>Centre backs</dt><dd>They are measured by what they do, not by what they prevent. Robin Le Normand, a champion, is {{le_normand_puesto}} of {{jugadores_central}} and William Saliba {{saliba_puesto}}: a defender who rarely needs to tackle or clear scores low on tackles and clearances.</dd></div>
+          <div><dt>Off the bench</dt><dd>Minutes as a substitute count like any others, and in the wider sample the same player produces more per 90 minutes off the bench than as a starter. Daniel Olmo, {{olmo_puesto}} of his position, played {{olmo_suplente}} of his minutes in matches he did not start.</dd></div>
+          <div><dt>A few minutes</dt><dd>Some positions are decided by very little: Kylian Mbappé is rated as a striker by {{mbappe_minutos_de_mas}} minutes.</dd></div>
+          <div><dt>Market</dt><dd>Values are a community's estimates. The expected value does not see injuries, contracts, club minutes or how old a valuation is.</dd></div>
+        </dl>
+      </div>
+      <div class="aparece">
+        <h3 class="titular">Open ends the project records</h3>
+        <dl class="hechos" style="margin-top:16px">
+          <div><dt>Position time</dt><dd>Rebuilding time by position from the formation changes recorded in the events was left undone: it would change no measured result and would touch the base of everything.</dd></div>
+          <div><dt>Opponent strength</dt><dd>Neither part of the rating knows the opponent. It is a declared limit, not a solved one.</dd></div>
+          <div><dt>Goalkeepers per 90</dt><dd>The review left as an option measuring shot stopping per 90 minutes instead of per shot; it would change who is near the top and was not adopted.</dd></div>
+          <div><dt>Follow-up of undervalued players</dt><dd>Transfers, club starts and later trajectory were proposed as optional columns and were not added.</dd></div>
+          <div><dt>Other tournaments</dt><dd>The dates, format and checkpoints of the tournament are parameters in one module; nothing else has been run on another competition.</dd></div>
+        </dl>
+        <div class="prosa" style="margin-top:26px">
+          <p><strong>What the project contributes.</strong> A rating of a tournament that can be rerun from the raw data, that shows the statistic behind every point, that measures how much it would move, and that states in the same place as the result what it cannot say.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================ 09 ABOUT -->
+<section class="seccion" id="about" aria-labelledby="about-t">
+  <div class="contenedor">
+    <header class="seccion-cab aparece">
+      <p class="rotulo"><span class="num">09</span><span class="antetitulo">About &amp; GitHub</span></p>
+      <h2 id="about-t">About the project</h2>
+      <p class="entradilla">A program in Python that downloads the data, rebuilds every table exactly and tests its own definitions, and this page, which only shows those tables.</p>
+    </header>
+
+    <div class="dos-iguales">
+      <div class="aparece">
+        <h3 class="titular">Code</h3>
+        <div class="prosa-menor" style="margin-top:12px">
+          <p id="repositorio-texto">The repository holds the program, the published tables, the decision log and this page.</p>
+          <p style="margin-top:14px" id="repositorio-enlaces"></p>
+        </div>
+        <h3 class="titulillo" style="margin:30px 0 12px">Tools</h3>
+        <ul class="tecnologias">
+          <li>Python 3.12</li><li>pandas</li><li>NumPy</li><li>scikit-learn<small>shot model</small></li><li>SciPy</li><li>PyArrow</li><li>requests</li><li>pytest</li><li>ruff</li>
+          <li>HTML, CSS, JavaScript<small>no build step</small></li><li>D3<small>charts</small></li>
+        </ul>
+        <h3 class="titulillo" style="margin:30px 0 12px">Running it</h3>
+        <pre class="arbol">python -m venv .venv
+pip install -r requirements.txt -r requirements-dev.txt \
+            -c constraints.txt
+<i># every step: rebuilds outputs/, the README and this page</i>
+python main.py
+<i># definitions, facts of the tournament, reproducibility</i>
+pytest
+<i># this page, served locally (or open web/index.html)</i>
+python -m http.server -d web</pre>
+      </div>
+      <div class="aparece">
+        <h3 class="titular">Structure of the repository</h3>
+        <pre class="arbol" style="margin-top:16px"><b>main.py</b>            <i>entry point: the steps and their inputs</i>
+<b>euro2024/</b>          <i>the method, one module per subject</i>
+  datos/            <i>download and reading of the sources</i>
+  minutos.py  posiciones.py  metricas.py  ajuste.py
+  jugadores.py  porteros.py  plantillas.py  indice.py
+  onces.py  mercado.py  infravalorados.py
+  cifras.py  web.py  fotos.py
+<b>outputs/</b>           <i>the published tables (CSV)</i>
+<b>web/</b>               <i>this page: template, styles, scripts</i>
+<b>docs/</b>
+  decisiones.md     <i>every decision and what the review said</i>
+  diccionario_de_datos.md
+                    <i>every column of every table</i>
+<b>tests/</b>             <i>definitions, facts, reproducibility</i>
+<b>reports/</b>           <i>how providers and clubs rate players</i>
+<b>data/referencia/</b>   <i>hashes of the sources, hand-made lists</i>
+<b>notebooks/</b>         <i>the original course assignment</i></pre>
+      </div>
+    </div>
+
+    <div class="bloque aparece">
+      <h3 class="titular">Data and credits</h3>
+      <div class="statsbomb" style="margin-top:18px">
+        <img src="img/statsbomb-logo.png" alt="StatsBomb" width="190" height="31">
+        <p>Event data: <a href="https://github.com/hudl/open-data">StatsBomb Open Data</a>, used under its <a href="https://github.com/hudl/open-data/blob/master/LICENSE.pdf">user agreement</a>. The data belong to StatsBomb and are not redistributed here: the program downloads them.</p>
+      </div>
+      <dl class="hechos" style="margin-top:22px">
+        <div><dt>Market values</dt><dd>Transfermarkt, through <a href="https://github.com/dcaribou/transfermarkt-datasets">dcaribou/transfermarkt-datasets</a> (CC0 1.0).</dd></div>
+        <div><dt>Player photographs</dt><dd>Wikimedia Commons, under the licence of each file; only Creative Commons BY and BY-SA, CC0 and public domain are accepted. {{web_fotos}} of the {{web_fichas}} ranked players have one, and the rest show three letters of their surname. A player is found on Wikidata by his Transfermarkt identifier, never by name, and the date of birth has to match; the photograph is the image of that Wikidata item. A review by eye sets the crop and discards a photograph in which the face cannot be seen; it does not check who is in the picture. Photographs are shown cropped and in greyscale. <a href="#" id="creditos-abrir">Author and licence of every photograph</a>.</dd></div>
+        <div><dt>Cover photograph</dt><dd>Olympiastadion Berlin, where the final was played, photographed in September 2015: <a href="https://commons.wikimedia.org/wiki/File:Olympiastadion_Berlin_Sep-2015.jpg">Martijn Mureau, Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a>. Shown cropped, darkened and in greyscale.</dd></div>
+        <div><dt>Flags</dt><dd><a href="https://github.com/lipis/flag-icons">flag-icons</a> (MIT).</dd></div>
+        <div><dt>Typefaces</dt><dd>Archivo, Source Serif 4 and IBM Plex Mono (SIL Open Font License), served from this site.</dd></div>
+        <div><dt>Charts</dt><dd><a href="https://d3js.org">D3</a> (ISC), served from this site.</dd></div>
+        <div><dt>Licence</dt><dd>The code is under the MIT licence.</dd></div>
+      </dl>
+      <details class="creditos" id="creditos" style="margin-top:22px">
+        <summary>Author and licence of every player photograph</summary>
+        <div class="tabla-caja" style="margin-top:12px;max-height:420px"><table class="tabla" id="tabla-creditos"><thead></thead><tbody></tbody></table></div>
+      </details>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer class="pie">
+  <div class="contenedor pie-rejilla">
+    <div>
+      <p class="marca"><i></i><b>Euro 2024</b></p>
+      <p style="margin-top:12px;max-width:52ch">Player Performance Analysis. A rating of what each player did at UEFA Euro 2024, within his position, from open event data. It describes one tournament.</p>
+      <p style="margin-top:12px;max-width:52ch">Not affiliated with UEFA, StatsBomb or Transfermarkt. Names of competitions and organisations are used only to identify them.</p>
+    </div>
+    <nav aria-label="Sections, footer">
+      <h3>Sections</h3>
+      <ul>
+        <li><a href="#overview">Overview</a></li><li><a href="#methodology">Methodology</a></li><li><a href="#rankings">Rankings</a></li><li><a href="#xi">The XI</a></li><li><a href="#players">Players</a></li>
+        <li><a href="#analysis">Data Analysis</a></li><li><a href="#decisions">Decisions</a></li><li><a href="#conclusions">Conclusions</a></li><li><a href="#about">About</a></li>
+      </ul>
+    </nav>
+    <div>
+      <h3>Sources</h3>
+      <ul>
+        <li>Data: <a href="https://github.com/hudl/open-data">StatsBomb Open Data</a></li>
+        <li>Market values: <a href="https://github.com/dcaribou/transfermarkt-datasets">transfermarkt-datasets</a></li>
+        <li>Photographs: <a href="https://commons.wikimedia.org">Wikimedia Commons</a>, credited in <a href="#about">About</a></li>
+        <li id="pie-repositorio"></li>
+      </ul>
+    </div>
+  </div>
+</footer>
+
+<dialog class="ficha" id="ficha" aria-labelledby="ficha-nombre">
+  <div class="ficha-cuerpo" id="ficha-cuerpo">
+    <div class="ficha-barra">
+      <span class="antetitulo">Player profile</span>
+      <span style="display:flex;gap:8px">
+        <button type="button" class="boton boton-linea boton-menor" id="ficha-comparar">Compare</button>
+        <button type="button" class="boton boton-linea boton-menor" id="ficha-cerrar">Close</button>
+      </span>
+    </div>
+    <div class="ficha-dentro" id="ficha-dentro"></div>
+  </div>
+</dialog>
+
+<div class="flotante" id="flotante" role="tooltip"></div>
+
+<noscript><p style="padding:20px;background:#d9a441;color:#0e1113;font-weight:600">This page builds its rankings, pitch and charts with JavaScript. The method and the conclusions above are readable without it; the tables are in the repository's outputs folder.</p></noscript>
+
+<script src="vendor/d3.min.js" defer></script>
+<script src="datos/datos.js" defer></script>
+<script src="js/base.js" defer></script>
+<script src="js/graficos.js" defer></script>
+<script src="js/ficha.js" defer></script>
+<script src="js/secciones.js" defer></script>
+<script src="js/ranking.js" defer></script>
+<script src="js/once.js" defer></script>
+<script src="js/analisis.js" defer></script>
+<script src="js/app.js" defer></script>
+</body>
+</html>

@@ -1,0 +1,13 @@
+# Entorno y caches de Python
+.venv/
+__pycache__/
+.pytest_cache/
+.ruff_cache/
+
+# Datos descargados: el programa los vuelve a bajar de sus fuentes.
+# La licencia de StatsBomb Open Data no permite redistribuirlos.
+data/raw/
+data/intermedio/
+
+# Notas de trabajo de la investigacion previa (el informe final esta en reports/)
+research_notes/
